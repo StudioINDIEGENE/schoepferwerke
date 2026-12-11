@@ -464,7 +464,7 @@ def preise(label, titel, unterzeile, karten_daten, zentriert=False, stempel_text
         f'<p class="t-h2 preis__betrag">{betrag}</p>'
         f'<ul class="preis__liste">' + "".join(f'<li>{p}</li>' for p in punkte) + '</ul>'
         f'<a class="pille pille--{"gruen" if ton == "weiss" else "weiss"} t-label preis__knopf" href="session-buchen.html">'
-        f'<span class="pille__punkt pille__punkt--b"></span>Jetzt buchen<span class="pille__punkt pille__punkt--a"></span></a>'
+        f'<span class="pille__punkt pille__punkt--b"></span>{"Jetzt anfragen" if stempel_texte[i] else "Jetzt buchen"}<span class="pille__punkt pille__punkt--a"></span></a>'
         f'<p class="t-klein preis__hinweis">{hinweis}</p>'
         f'</article>'
         for i, (h, dauer, betrag, punkte, hinweis, ton) in enumerate(karten_daten))

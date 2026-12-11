@@ -54,7 +54,7 @@ ANG_BLOECKE = [
         "ist klar geführt und ermöglicht dir eine stabile, sichere Entwicklung.",
       ],
       eckdaten=[("Dauer", "6 Wochen"), ("Deine Investition", "2.500 Euro")],
-      knopf=("Jetzt buchen (2.500 €)", "session-buchen.html")),
+      knopf=("Jetzt anfragen", "session-buchen.html")),
 
  dict(kennung="seelenmacht", stempel=("Ausgebucht", "bis 2028"), bild="natur-sonnenaufgang",
       titel="13 Wochen – Erwacht in deiner Seelenmacht. <span class=\"akzent\">Revolutionär</span>",
@@ -72,7 +72,7 @@ ANG_BLOECKE = [
         "Übereinstimmung mit deiner Seelenmission.",
       ],
       eckdaten=[("Dauer", "13 Wochen"), ("Deine Investition", "5.500 Euro")],
-      knopf=("Jetzt buchen (5.500 €)", "session-buchen.html")),
+      knopf=("Jetzt anfragen", "session-buchen.html")),
 
  dict(kennung="kennenlernen", bild="natur-bergsee-spiegel",
       titel="Kennenlerngespräch – dein erster Schritt. <span class=\"akzent\">Bewusst</span>",

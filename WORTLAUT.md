@@ -305,6 +305,15 @@ ist „körperlich“ ohne Endung und mit Komma, wie die übrigen Glieder der
 Aufzählung. Die ähnliche Aufzählung im Fragenblock („energetisch,
 emotional, zellulär und im Bewusstsein“) ist unverändert.
 
+## 11. Dezember 2026, Knöpfe der ausgebuchten Angebote
+
+Von Benjamin angewiesen: Bei 6 und 13 Wochen, die den Stempel
+„Ausgebucht bis 2028“ tragen, steht „Jetzt anfragen“ statt „Jetzt
+buchen“. Auf den Preiskarten (Startseite und Angebotsseite) und in den
+beiden Angebotsblöcken, dort vorher „Jetzt buchen (2.500 €)“ und „Jetzt
+buchen (5.500 €)“. Der Preis steht im Block weiter unter „Deine
+Investition“. Die 1:1 Session behält „Jetzt buchen“.
+
 ## Noch nicht angetastet
 
 - „Direktbuchung möglich“ in der ersten Preiskarte und im Fragenkatalog
