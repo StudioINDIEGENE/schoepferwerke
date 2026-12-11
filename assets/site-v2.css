@@ -2293,3 +2293,33 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
 @media (max-width: 809px) {
   .hinweis .hinweis__innen p { font-size: 16.5px; }
 }
+
+/* Initiationen, letzter Schlussabsatz („Ich begleite diese Räume
+   persönlich …“) hervorgehoben: groß in der Serifenschrift, dunkel,
+   zwischen zwei kurzen Goldlinien, wie die Frage auf Über mich. */
+.raeume__schlusstext p:last-child {
+  position: relative;
+  max-width: 780px;
+  margin-top: clamp(20px, 3vw, 36px);
+  padding: clamp(28px, 3.5vw, 44px) 0;
+  font-family: var(--serif);
+  font-size: clamp(24px, 2.5vw, 34px);
+  line-height: 1.38;
+  letter-spacing: -.015em;
+  color: var(--dunkel);
+  text-wrap: balance;
+}
+
+.raeume__schlusstext p:last-child::before,
+.raeume__schlusstext p:last-child::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: clamp(48px, 6vw, 80px);
+  height: 2px;
+  transform: translateX(-50%);
+  background: rgba(214, 184, 92, .7);
+}
+
+.raeume__schlusstext p:last-child::before { top: 0; }
+.raeume__schlusstext p:last-child::after { bottom: 0; }
