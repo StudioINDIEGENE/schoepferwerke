@@ -179,7 +179,7 @@ FAQ = [
  ("Kann ich die Kosten erstatten lassen?", [
   "In der Regel nicht. Meine Angebote fallen in den Bereich der persönlichen Entwicklung und "
   "Bewusstseinsarbeit und werden nicht von Krankenkassen übernommen."]),
- ("Ich arbeite für die Seele.", [
+ ("Ich arbeite für die Seele", [
   "Ich freue mich über dein Interesse – Wenn wir im Seelenkern wieder integer sind, beginnt sich "
   "unser gesamtes System neu zu ordnen. Wir kommen vollständig in unserer physischen Verkörperung "
   "an und unser angelegtes Seelenpotenzial kann bewusst gelebt werden. Aus dieser Kohärenz entsteht "
@@ -329,8 +329,10 @@ def faq_block():
               </div></div>
             </details>""")
     fragen = "\n\n".join(teile)
-    return f"""    <div class="kurve kurve--fluss" aria-hidden="true"><svg viewBox="0 0 2880 96" preserveAspectRatio="none"><path d="M0,64 C360,20 1080,90 1440,40 C1800,16 2520,88 2880,64 L2880,96 L0,96 Z" fill="#eef5f4"/></svg></div>
-    <section class="faq" aria-labelledby="faq-titel">
+    # Bis zum 11. Dezember 2026 stand der Fragenblock auf hellem Salbei,
+    # eine Welle leitete hinein. Jetzt trägt er den Papiergrund der Seite,
+    # die Welle entfällt.
+    return f"""    <section class="faq" aria-labelledby="faq-titel">
       <div class="bahn faq__zeile">
         <div class="s5 faq__links">
           <div class="block faq__kopfteil">
@@ -371,7 +373,7 @@ def fuss(aktiv):
       <div class="s6">
         <div class="block newsletter">
           <div class="newsletter__text">
-            <h2 class="t-h1 newsletter__titel auftritt">Bleib in Verbindung.</h2>
+            <h2 class="t-h1 newsletter__titel auftritt">Bleib in Verbindung</h2>
             <p class="newsletter__zeile auftritt">Melde dich an und erhalte inspirierende Impulse für deine innere Entwicklung. Dich erwarten kraftvolle, kostenfreie Meditationen, sowie ausgewählte Einblicke und Informationen zu meinen aktuellen Angeboten.</p>
           </div>
           <form class="newsletter__form auftritt" name="newsletter" method="post" data-newsletter

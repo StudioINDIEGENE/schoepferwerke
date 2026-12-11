@@ -904,10 +904,12 @@ html, body { overflow-x: clip; }
   text-shadow: 0 1px 16px rgba(8, 16, 15, .6);
 }
 
-/* Desktop: breites Band in 2 zu 1 wie die Angebotsbänder. Der Turm steht
-   ganz im Bild, die Gipfelspitze fällt weg. */
+/* Desktop: Band in 16 zu 10. Die Gipfelspitze liegt bei 6 Prozent der
+   Bildhöhe, in 2 zu 1 fiel sie weg. Jetzt zeigt das Band 2 bis 85
+   Prozent der Höhe: über der Spitze bleibt Himmel, der Steinturm steht
+   mit seinem Sockel ganz im Bild. */
 @media (min-width: 1200px) {
-  .breitbild__bild--spruch img { aspect-ratio: 2 / 1; object-position: 50% 60%; }
+  .breitbild__bild--spruch img { aspect-ratio: 16 / 10; object-position: 50% 12%; }
 }
 
 /* Tablet quer: in 3 zu 2 passt das ganze Bild samt Gipfel. Der Satz
@@ -2041,3 +2043,125 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: var(--atem); }
   .raeume__wege .s4, .raeume__wege .s7 { flex: 0 0 auto; width: 100%; }
   .raeume__bild { max-width: 436px; }
 }
+
+/* ===================================== Kopf, 11. Dezember 2026
+   Die Wortmarke stand im dünnen Schnitt und ging neben der Leiste unter.
+   Sie steht jetzt im halbfetten Schnitt von Crimson Text, etwas größer,
+   der Zusatz ebenfalls halbfett. Der Ring wird mit ihr größer. */
+.wortmarke__name {
+  font-weight: 600;
+  font-size: 28px;
+  letter-spacing: .05em;
+}
+
+.wortmarke__zusatz {
+  font-weight: 600;
+  font-size: 12.5px;
+  letter-spacing: .06em;
+}
+
+.logo { width: 38px; height: 38px; }
+.logo__ring { width: 28px; height: 28px; }
+.logo__punkt { inset: 10px; }
+
+@media (max-width: 1199px) {
+  .wortmarke__name { font-size: 23px; }
+  .wortmarke__zusatz { font-size: 11.5px; }
+}
+
+@media (max-width: 359px) {
+  .wortmarke__name { font-size: 21px; }
+}
+
+/* „Session buchen“ in der Kopfleiste in Ocker. Weiße Schrift erreichte
+   auf Ocker nur 2,7 zu 1, die dunkle Schrift 4,9 zu 1. */
+.kopf__menue .pille--gruen {
+  background: #c9963a;
+  color: var(--dunkel);
+  box-shadow: 0 1px 2px rgba(46, 50, 49, .10), 0 6px 18px rgba(169, 128, 40, .30);
+}
+
+.kopf__menue .pille--gruen:hover {
+  background: #d4a44c;
+  box-shadow: 0 2px 4px rgba(46, 50, 49, .12), 0 10px 26px rgba(169, 128, 40, .38);
+}
+
+.kopf__menue .pille--gruen .pille__punkt--a { background: var(--dunkel); }
+.kopf__menue .pille--gruen .pille__punkt--b { background: #ffffff; }
+
+/* ======================================= Stempel „Ausgebucht bis 2028“
+   Eine runde Siegelmarke im Stil des Logos: Papiergrund, doppelter Ring
+   in tiefem Ocker, ringsum Selbstermächtigung und Schöpferwerke, in der
+   Mitte die Botschaft. Leicht schräg auf die obere rechte Ecke gesetzt,
+   wie von Hand gestempelt. Tiefes Ocker auf Papier: 5,0 zu 1. */
+.preis--stempel { position: relative; }
+.preis--stempel .preis__titel { padding-right: 56px; }
+
+.stempel {
+  position: absolute;
+  top: -38px;
+  right: -26px;
+  z-index: 2;
+  width: 144px;
+  height: 144px;
+  transform: rotate(-12deg);
+  filter: drop-shadow(0 8px 18px rgba(20, 30, 28, .22));
+  pointer-events: none;
+}
+
+.stempel svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.stempel__grund { fill: #fbf7ee; }
+.stempel__ring { fill: none; stroke: #8f6219; }
+
+.stempel__rund {
+  fill: #8f6219;
+  font-family: var(--grotesk);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+
+.stempel__oben {
+  fill: #8f6219;
+  font-family: var(--grotesk);
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+
+.stempel__unten {
+  fill: #8f6219;
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+/* Unter 1200 Pixeln stehen die Karten untereinander, nahe am
+   Bildschirmrand. Dort sitzt der Stempel ganz in der Karte. */
+@media (max-width: 1199px) {
+  .stempel { width: 124px; height: 124px; top: -18px; right: 14px; }
+  .preis--stempel .preis__titel { padding-right: 120px; }
+}
+
+/* Am Telefon würde der Platz neben dem Stempel die Karte über den Rand
+   drücken, das Wort „transformative“ passt dann nicht mehr in die Zeile.
+   Dort steht der Titel unter dem Stempel. */
+@media (max-width: 809px) {
+  .stempel { width: 104px; height: 104px; top: -16px; right: 10px; }
+  .preis--stempel { padding-top: 84px; }
+  .preis--stempel .preis__titel { padding-right: 0; }
+}
+
+/* Fragenblock im Papiergrund der übrigen Seite (11. Dezember 2026).
+   Vorher lag er auf hellem Salbei. Die Wellen davor und danach tragen
+   jetzt ebenfalls keinen eigenen Grund mehr, die Seite scheint durch. */
+.faq { background: transparent; }
+.kurve--in-buchung { background: transparent; }
+body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
+
+/* Rechtsseiten: Der einleitende Absatz begann mit einem Einzug von einem
+   Fünftel der Breite, aus der Framer-Vorlage übernommen, und wirkte wie
+   mittig angefangen. Er beginnt jetzt bündig wie alles andere. */
+.intro { text-indent: 0; }

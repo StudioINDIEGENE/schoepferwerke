@@ -42,7 +42,7 @@ QUELLE_SCHLUSS = [
 ]
 
 ANGEBOTE_LABEL = "Angebote"
-ANGEBOTE_TITEL = "Wege in deine <em>Schöpferkraft</em>."
+ANGEBOTE_TITEL = "Wege in deine <em>Schöpferkraft</em>"
 ANGEBOTE_UNTERZEILE = ("Wähle die Begleitung, die deinem aktuellen Feld entspricht — von der "
                        "klaren Einzel-Session bis zur tief geführten Transformation oder "
                        "Initiationen mit Selbststudium.")
@@ -50,18 +50,16 @@ ANGEBOTE_UNTERZEILE = ("Wähle die Begleitung, die deinem aktuellen Feld entspri
 ANGEBOTE_KARTEN = [
  ("natur-matterhorn-karte", "Matterhorn im ersten Morgenlicht, gespiegelt in einem Bergsee",
   "Einmalige 1:1 Session",
-  "Ein klarer Raum für Orientierung, Lösung und die erste tiefe Rückverbindung zu deiner inneren "
-  "Ordnung.",
+  "Ein klarer Raum für Orientierung, Lösung und tiefe Rückverbindung zu deinem Seelenkern.",
   "angebote.html#portal"),
  ("natur-alpengluehen-karte", "Gipfel im Alpenglühen, gespiegelt im stillen See",
   "6 Wochen intensive Begleitung",
-  "Für eine intensivere Stabilisierung deiner Seelenkraft, wenn dein System kontinuierliche "
-  "Begleitung wünscht.",
+  "Für eine intensive Stabilisierung deiner Seelenkraft im physischen Körper.",
   "angebote.html#lichtkoerper"),
  ("natur-sonnenaufgang-karte", "Sonnenaufgang über gestaffelten Bergketten",
   "13 Wochen transformative Reise",
-  "Eine tiefgreifende Reise für Menschen, die ihre innere Führung nicht nur erkennen, sondern "
-  "verkörpern wollen.",
+  "Eine tief transformierende Reise in die eigene Verbindung und Verkörperung des angeborenen "
+  "Seelenpotentials.",
   "angebote.html#seelenmacht"),
 ]
 
@@ -71,7 +69,7 @@ ANGEBOTE_KNOEPFE = [
  ("Über mich", "ueber-mich.html", "weiss"),
 ]
 
-ABLAUF_TITEL = "So arbeiten wir zusammen."
+ABLAUF_TITEL = "So arbeiten wir zusammen"
 ABLAUF_UNTERZEILE = "Der Einstieg ist einfach. Der Prozess ist tief. Das Ergebnis ist dauerhaft."
 
 ABLAUF = [
@@ -124,7 +122,7 @@ AUFRUF_TEXT = [
 AUFRUF_KNOPF = ("Beginne deine Reise", "session-buchen.html")
 
 PREISE_LABEL = "Preise"
-PREISE_TITEL = "Begleitung, die zu dir passt."
+PREISE_TITEL = "Begleitung, die zu dir passt"
 PREISE_UNTERZEILE = "Wir beginnen dort, wo du gerade stehst…"
 
 PREISE = [
@@ -148,6 +146,14 @@ PREISE = [
   "Für tiefgreifende Transformation in Übereinstimmung mit deiner Seelenmission.", "dunkel"),
 ]
 
+# Stempel auf den Preiskarten, je Karte (Zeile oben, Zeile unten) oder None.
+# Von Benjamin am 11. Dezember 2026 für die beiden längeren Begleitungen.
+PREISE_STEMPEL = [
+ None,
+ ("Ausgebucht", "bis 2028"),
+ ("Ausgebucht", "bis 2028"),
+]
+
 # Aufnahme von Agnes (Panasonic, 9. September 2012), am 30. September
 # 2026 von Benjamin als Grund des Zitats bestimmt und farblich an die
 # anderen Bilder angeglichen. Der Steinturm steht links, das Zitat rechts.
@@ -155,23 +161,23 @@ BREITBILD = "natur-steinturm"
 BREITBILD_HOCH = "natur-steinturm-hoch"   # Hochformat fürs Telefon
 BREITBILD_ALT = "Steinturm mit rot-weißem Wegzeichen vor einem Berggipfel und einem Gletscher"
 BREITBILD_TITEL = ("Eine erste Session ist oft der Beginn einer tiefen verbundenen Freundschaft "
-                   "zu dir.")
+                   "zu dir")
 BREITBILD_TEXT = [
  "Ich begleite dich nicht im klassischen Sinne, ich öffne Tore, durch die du hindurchgehen kannst.",
- "Ich öffne Räume, in denen du dich erinnerst. An deinen Ursprung. An deine Natur.",
+ "Ich öffne Räume, in denen du dich erinnerst. An deinen Ursprung. An deine wahre göttliche Natur.",
 ]
 
 # Von Benjamin am 30. September 2026 vorgegeben. Gegenüber der Eingabe
 # nur Schreibung und Satzzeichen: "braucht" statt "brauch", Halbgeviert-
 # striche statt Bindestriche, deutsche Anführungszeichen, der führende
 # Strich vor der Quelle wie bei den beiden anderen Zitaten der Seite.
-ZITAT = ("„Es braucht keinen geistigen Vermittler zwischen Mensch und Schöpfung. "
+ZITAT = ("„Es braucht keinen geistigen Vermittler zwischen Mensch und Schöpfer. "
          "Ein Leben in Übereinstimmung mit der eigenen Seelennatur – in tiefer Beziehung "
          "mit dem Schöpfergeist zu leben – das ist normal.“")
 ZITAT_QUELLE = "— Agnes Aichholzer, Mentorin für Selbstermächtigung &amp; Seelenintegration"
 
 ZAHLEN_TITEL = ("Von ersten Schritten zu dauerhafter Veränderung — diese Zahlen spiegeln wider, "
-                "was entsteht, wenn man den Weg gemeinsam geht.")
+                "was entsteht, wenn man den Weg gemeinsam geht")
 ZAHLEN_UNTERZEILE = ("Hinter jeder Zahl steckt eine Geschichte. Diese Meilensteine zeigen die "
                      "Arbeit, die Tiefe und die Sorgfalt, die ich in jeden einzelnen Schritt "
                      "einbringe.")
@@ -185,7 +191,7 @@ ZAHLEN = [
 ]
 
 STIMMEN_LABEL = "Erfahrungsberichte"
-STIMMEN_TITEL = "Stimmen von Menschen, die sich selbst wieder begegnet sind."
+STIMMEN_TITEL = "Stimmen von Menschen, die sich selbst wieder begegnet sind"
 
 STIMMEN = [
  ("Schon lange habe ich das Gefühl, dass ich mich nicht mehr verstecken will. Ich arbeite schon "

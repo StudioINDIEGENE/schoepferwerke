@@ -81,9 +81,9 @@ def baue_ueber_mich():
 
 BUCHUNG = dict(
     label="Lebe dein Potenzial",
-    titel="Veränderung beginnt mit der bewussten Entscheidung für dich loszugehen.",
+    titel="Veränderung beginnt mit der bewussten Entscheidung für dich loszugehen",
     unterzeile="Nimm Kontakt auf und informiere dich über meine Programme.",
-    einleitung="Ich begleite jene, die entschieden sind.",
+    einleitung="Ich begleite jene, die entschieden sind",
     absaetze=[
         "Menschen, die ihr Leben selbst in die Hand nehmen und bereit sind, Verantwortung für ihr "
         "inneres Erleben zu übernehmen und eine echte, nachhaltige Veränderung anstreben.",
@@ -128,7 +128,8 @@ def baue_startseite():
         bausteine.stimmen(st.STIMMEN_LABEL, st.STIMMEN_TITEL, st.STIMMEN),
         bausteine.ornament(),
         bausteine.aufruf(st.AUFRUF_TITEL, st.AUFRUF_TEXT, *st.AUFRUF_KNOPF),
-        bausteine.preise(st.PREISE_LABEL, st.PREISE_TITEL, st.PREISE_UNTERZEILE, st.PREISE),
+        bausteine.preise(st.PREISE_LABEL, st.PREISE_TITEL, st.PREISE_UNTERZEILE, st.PREISE,
+                         stempel_texte=st.PREISE_STEMPEL),
     )
     nach_faq = bausteine.buchung(**BUCHUNG)
     schreibe("index.html",
@@ -151,7 +152,8 @@ def baue_angebote():
         bausteine.zahlen(st.ZAHLEN_TITEL, st.ZAHLEN_UNTERZEILE, st.ZAHLEN),
         bausteine.stimmen(st.STIMMEN_LABEL, st.STIMMEN_TITEL, st.STIMMEN),
         bausteine.preise(re_.ANG_PREISE_LABEL, re_.ANG_PREISE_TITEL,
-                         re_.ANG_PREISE_UNTERZEILE, st.PREISE, zentriert=True),
+                         re_.ANG_PREISE_UNTERZEILE, st.PREISE, zentriert=True,
+                         stempel_texte=st.PREISE_STEMPEL),
         # Der Haftungshinweis stand direkt hinter den Beträgen. Jetzt
         # hinter dem Beleg, wo er niemanden mehr abschreckt.
         bausteine.hinweisblock(re_.ANG_HINWEIS_TITEL, re_.ANG_HINWEIS),

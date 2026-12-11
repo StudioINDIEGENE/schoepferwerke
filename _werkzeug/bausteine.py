@@ -422,9 +422,35 @@ def schritte(titel, unterzeile, eintraege):
     </section>"""
 
 
-def preise(label, titel, unterzeile, karten_daten, zentriert=False):
+def stempel(zeile_oben, zeile_unten, nr):
+    """Runde Siegelmarke im Stil des Logos: doppelter Ring in Ocker, rundum
+    Selbstermächtigung und Schöpferwerke, in der Mitte die Botschaft."""
+    bogen = f"stempel-bogen-{nr}"
+    return (f'<div class="stempel" role="img" aria-label="{zeile_oben} {zeile_unten}">'
+            f'<svg viewBox="0 0 200 200" aria-hidden="true" focusable="false">'
+            f'<defs><path id="{bogen}" d="M 27,100 a 73,73 0 1,1 146,0 a 73,73 0 1,1 -146,0"/></defs>'
+            f'<circle class="stempel__grund" cx="100" cy="100" r="96"/>'
+            f'<circle class="stempel__ring" cx="100" cy="100" r="92" stroke-width="3.5"/>'
+            f'<circle class="stempel__ring" cx="100" cy="100" r="85" stroke-width="1"/>'
+            f'<circle class="stempel__ring" cx="100" cy="100" r="61" stroke-width="1"/>'
+            f'<text class="stempel__rund"><textPath href="#{bogen}" textLength="456" '
+            f'lengthAdjust="spacing">SELBSTERMÄCHTIGUNG ✦ SCHÖPFERWERKE ✦</textPath></text>'
+            f'<text class="stempel__oben" x="100" y="96" text-anchor="middle">{zeile_oben.upper()}</text>'
+            f'<line class="stempel__ring" x1="62" y1="107" x2="138" y2="107" stroke-width="1"/>'
+            f'<text class="stempel__unten" x="100" y="132" text-anchor="middle">{zeile_unten}</text>'
+            f'</svg></div>')
+
+
+def preise(label, titel, unterzeile, karten_daten, zentriert=False, stempel_texte=None):
+    stempel_texte = stempel_texte or [None] * len(karten_daten)
+
+    def marke(i):
+        st = stempel_texte[i]
+        return stempel(st[0], st[1], i) if st else ''
+
     karten_html = "\n          ".join(
-        f'<article class="preis preis--{ton} auftritt">'
+        f'<article class="preis preis--{ton}{" preis--stempel" if stempel_texte[i] else ""} auftritt">'
+        + marke(i)
         + f'<h3 class="preis__titel">{h}</h3>'
         f'<p class="t-klein preis__dauer">{dauer}</p>'
         f'<p class="t-h2 preis__betrag">{betrag}</p>'
@@ -433,7 +459,7 @@ def preise(label, titel, unterzeile, karten_daten, zentriert=False):
         f'<span class="pille__punkt pille__punkt--b"></span>Jetzt buchen<span class="pille__punkt pille__punkt--a"></span></a>'
         f'<p class="t-klein preis__hinweis">{hinweis}</p>'
         f'</article>'
-        for h, dauer, betrag, punkte, hinweis, ton in karten_daten)
+        for i, (h, dauer, betrag, punkte, hinweis, ton) in enumerate(karten_daten))
     mitte = " preise__kopf--mitte" if zentriert else ""
     return f"""    <section class="preise" aria-labelledby="preise-titel">
       <div class="bahn preise__kopf{mitte}">

@@ -12,7 +12,7 @@ angeklebt, hier stehen sie als Eckdaten. Zusammengelaufene Sätze sind getrennt.
 ANG_BESCHREIBUNG = ("Die Begleitungsformate von Agnes Aichholzer: einmalige 1:1 Session, "
                     "6 Wochen Lichtkörperstabilisierung, 13 Wochen transformative Reise.")
 
-ANG_TITEL = "Der Weg in deine Schöpferkraft."
+ANG_TITEL = "Der Weg in deine Schöpferkraft"
 ANG_BILD = "natur-wegzeichen"   # Wegmarkierung Rot-Weiß-Rot am Baum
 ANG_UNTERZEILE = ("Entdecke die Begleitungsformate abgestimmt auf dein Thema, dein Tempo und "
                   "deine Tiefe.")
@@ -31,7 +31,7 @@ ANG_EINSTIEG = [
 
 ANG_BLOECKE = [
  dict(kennung="portal", bild="natur-matterhorn",
-      titel="1:1 – Das Seelen Portal. <span class=\"akzent\">Transformierend.</span>",
+      titel="1:1 – Das Seelen Portal. <span class=\"akzent\">Transformierend</span>",
       unterzeile="Eine einmalige, tiefgehende multidimensionale Sitzung.",
       absaetze=[
         "In diesem Raum erfolgt die gezielte Einstimmung deiner Seelenessenz in deinen physischen "
@@ -44,7 +44,7 @@ ANG_BLOECKE = [
       knopf=("Jetzt buchen (450 €)", "session-buchen.html")),
 
  dict(kennung="lichtkoerper", bild="natur-alpengluehen",
-      titel="6 Wochen – Lichtkörperstabilisierung. <span class=\"akzent\">Intensiv.</span>",
+      titel="6 Wochen – Lichtkörperstabilisierung. <span class=\"akzent\">Intensiv</span>",
       unterzeile="Eine strukturierte, intensive Begleitung über sechs Wochen.",
       absaetze=[
         "Der Fokus liegt auf der Stabilisierung deines Lichtkörpers und der kontinuierlichen "
@@ -57,7 +57,7 @@ ANG_BLOECKE = [
       knopf=("Jetzt buchen (2.500 €)", "session-buchen.html")),
 
  dict(kennung="seelenmacht", bild="natur-sonnenaufgang",
-      titel="13 Wochen – Erwacht in deiner Seelenmacht. <span class=\"akzent\">Revolutionär.</span>",
+      titel="13 Wochen – Erwacht in deiner Seelenmacht. <span class=\"akzent\">Revolutionär</span>",
       unterzeile="Eine tiefgreifende, transformative Reise über dreizehn Wochen.",
       absaetze=[
         "Diese Begleitung führt dich durch eine vollständige Neuausrichtung deines Systems – hin "
@@ -75,7 +75,7 @@ ANG_BLOECKE = [
       knopf=("Jetzt buchen (5.500 €)", "session-buchen.html")),
 
  dict(kennung="kennenlernen", bild="natur-bergsee-spiegel",
-      titel="Kennenlerngespräch – dein erster Schritt. <span class=\"akzent\">Bewusst.</span>",
+      titel="Kennenlerngespräch – dein erster Schritt. <span class=\"akzent\">Bewusst</span>",
       unterzeile="Ein klar gehaltener Raum für unsere erste Begegnung.",
       absaetze=[
         "In dieser Session nehme ich dich in deinem Feld wahr, ich lese was sich zeigt und was "
@@ -90,7 +90,7 @@ ANG_BLOECKE = [
 ]
 
 ANG_PREISE_LABEL = "Preise"
-ANG_PREISE_TITEL = "Wähle dein Format."
+ANG_PREISE_TITEL = "Wähle dein Format"
 ANG_PREISE_UNTERZEILE = ("Drei klare Wege in die Begleitung — von der einzelnen Tiefen-Session bis "
                          "zur länger geführten Transformation.")
 

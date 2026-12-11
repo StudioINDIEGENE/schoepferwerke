@@ -236,6 +236,60 @@ Aufgefallen, nicht geändert:
   kann“, der erste Schlussabsatz darunter mit „was durch dich in die
   Welt geboren werden möchte“. Beides steht nah beieinander.
 
+## 11. Dezember 2026, Titel ohne Schlusspunkt, Kartentexte, Zitat
+
+Von Benjamin angewiesen: „Bitte immer den Punkt am Ende bei Titeln weg.“
+Entfernt bei allen Überschriften, die mit Punkt endeten, auf allen Seiten:
+„Der Weg in deine Schöpferkraft“, „Wege in deine Schöpferkraft“, „So
+arbeiten wir zusammen“, „Eine erste Session ist oft der Beginn einer
+tiefen verbundenen Freundschaft zu dir“, „Von ersten Schritten zu
+dauerhafter Veränderung — diese Zahlen spiegeln wider, was entsteht,
+wenn man den Weg gemeinsam geht“, „Stimmen von Menschen, die sich selbst
+wieder begegnet sind“, „Begleitung, die zu dir passt“, „Wähle dein
+Format“, „Veränderung beginnt mit der bewussten Entscheidung für dich
+loszugehen“, „Ich begleite jene, die entschieden sind“, „Bleib in
+Verbindung“, die Frage „Ich arbeite für die Seele“ und die vier
+Angebotstitel („… Transformierend“, „… Intensiv“, „… Revolutionär“,
+„… Bewusst“). Punkte im Inneren eines Titels, etwa „Das Seelen Portal.
+Transformierend“, bleiben.
+
+Kartentexte der Angebote auf der Startseite:
+
+    1:1     vorher:  Ein klarer Raum für Orientierung, Lösung und die erste
+                     tiefe Rückverbindung zu deiner inneren Ordnung.
+            nachher: Ein klarer Raum für Orientierung, Lösung und tiefe
+                     Rückverbindung zu deinem Seelenkern.
+    6 Wo.   vorher:  Für eine intensivere Stabilisierung deiner
+                     Seelenkraft, wenn dein System kontinuierliche
+                     Begleitung wünscht.
+            nachher: Für eine intensive Stabilisierung deiner Seelenkraft
+                     im physischen Körper.
+    13 Wo.  vorher:  Eine tiefgreifende Reise für Menschen, die ihre innere
+                     Führung nicht nur erkennen, sondern verkörpern wollen.
+            nachher: Eine tief transformierende Reise in die eigene
+                     Verbindung und Verkörperung des angeborenen
+                     Seelenpotentials.
+
+Gegenüber Benjamins Eingabe: „Eine“ statt „Ein“ am Anfang des dritten
+Textes, und ein Schlusspunkt an allen drei, weil es Fließtext ist, kein
+Titel. „Seelenpotentials“ steht wie geschrieben, die Seite schreibt
+sonst „Potenzial“ („Lebe dein Potenzial“). Beides ist richtig.
+
+Satz über dem Steinturm-Bild:
+
+    vorher:  … An deinen Ursprung. An deine Natur.
+    nachher: … An deinen Ursprung. An deine wahre göttliche Natur.
+
+Zitat im Steinturm-Bild:
+
+    vorher:  … zwischen Mensch und Schöpfung.
+    nachher: … zwischen Mensch und Schöpfer.
+
+Neu auf den Preiskarten „6 Wochen“ und „13 Wochen“: ein Stempel
+„Ausgebucht bis 2028“, ringsum „Selbstermächtigung ✦ Schöpferwerke“.
+Die Knöpfe „Jetzt buchen“ auf diesen Karten und auf der Angebotsseite
+sind unverändert.
+
 ## Noch nicht angetastet
 
 - „Direktbuchung möglich“ in der ersten Preiskarte und im Fragenkatalog
