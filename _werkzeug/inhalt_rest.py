@@ -43,7 +43,7 @@ ANG_BLOECKE = [
       eckdaten=[("Dauer", "2,5 Stunden"), ("Deine Investition", "450 Euro")],
       knopf=("Jetzt buchen (450 €)", "session-buchen.html")),
 
- dict(kennung="lichtkoerper", bild="natur-alpengluehen",
+ dict(kennung="lichtkoerper", stempel=("Ausgebucht", "bis 2028"), bild="natur-alpengluehen",
       titel="6 Wochen – Lichtkörperstabilisierung. <span class=\"akzent\">Intensiv</span>",
       unterzeile="Eine strukturierte, intensive Begleitung über sechs Wochen.",
       absaetze=[
@@ -56,7 +56,7 @@ ANG_BLOECKE = [
       eckdaten=[("Dauer", "6 Wochen"), ("Deine Investition", "2.500 Euro")],
       knopf=("Jetzt buchen (2.500 €)", "session-buchen.html")),
 
- dict(kennung="seelenmacht", bild="natur-sonnenaufgang",
+ dict(kennung="seelenmacht", stempel=("Ausgebucht", "bis 2028"), bild="natur-sonnenaufgang",
       titel="13 Wochen – Erwacht in deiner Seelenmacht. <span class=\"akzent\">Revolutionär</span>",
       unterzeile="Eine tiefgreifende, transformative Reise über dreizehn Wochen.",
       absaetze=[

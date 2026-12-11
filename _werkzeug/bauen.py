@@ -140,7 +140,7 @@ def baue_startseite():
 def baue_angebote():
     bloecke = [bausteine.angebot(b["bild"], b["titel"], b["unterzeile"], b["absaetze"],
                                  b["eckdaten"], b["knopf"][0], b["knopf"][1], b["kennung"],
-                                 badge=b.get("badge"))
+                                 badge=b.get("badge"), marke=b.get("stempel"))
                for b in re_.ANG_BLOECKE]
     inhalt = bausteine.inhaltsseite(
         bausteine.kopfbereich(re_.ANG_TITEL, re_.ANG_UNTERZEILE, bild=re_.ANG_BILD),

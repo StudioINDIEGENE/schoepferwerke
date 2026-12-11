@@ -602,15 +602,18 @@ def stimmen(label, titel, eintraege):
 # ===================================================================
 
 def angebot(bild, titel, unterzeile, absaetze, eckdaten, knopf_text, knopf_ziel, kennung,
-            badge=None):
+            badge=None, marke=None):
     """Ein Angebotsblock. Im Original volle Breite, 88px Rand, Überschrift 84px."""
     text = "".join(f'<p>{a}</p>' for a in absaetze)
     badge_html = f'<p class="angebot__badge t-label auftritt">{badge}</p>' if badge else ''
+    # Stempel wie auf den Preiskarten, an der Kante zwischen Bild und Titel
+    if marke:
+        badge_html = stempel(marke[0], marke[1], f"a-{kennung}") + badge_html
     daten = "".join(f'<li><span class="eck__name">{n}</span><span class="eck__wert">{w}</span></li>'
                     for n, w in eckdaten)
     bildteil = (f'<div class="angebot__bild auftritt fenster">{bild_tag(bild, "", 1440, 1580, "", "lazy", "100vw")}</div>'
                 if bild else '')
-    return f"""    <section class="angebot" id="{kennung}" aria-labelledby="{kennung}-t">
+    return f"""    <section class="angebot{" angebot--stempel" if marke else ""}" id="{kennung}" aria-labelledby="{kennung}-t">
       {bildteil}
       <div class="angebot__innen">
         {badge_html}<h2 class="t-angebot auftritt" id="{kennung}-t">{titel}</h2>
@@ -623,15 +626,15 @@ def angebot(bild, titel, unterzeile, absaetze, eckdaten, knopf_text, knopf_ziel,
 
 
 def hinweisblock(titel, absaetze):
-    text = "".join(f'<p class="t-klein">{a}</p>' for a in absaetze)
+    """Hinweis zur Eigenverantwortung: mittig, zwischen zwei Goldlinien,
+    mit dem Goldpunkt des Logos über dem Titel."""
+    text = "".join(f'<p>{a}</p>' for a in absaetze)
     return f"""    <section class="hinweis">
-      <div class="bahn">
-        <div class="s3"></div>
-        <div class="s9">
-          <div class="block hinweis__innen auftritt">
-            <h2 class="t-label hinweis__titel">{titel}</h2>
-            {text}
-          </div>
+      <div class="bahn hinweis__zeile">
+        <div class="block hinweis__innen auftritt">
+          <span class="hinweis__punkt" aria-hidden="true"></span>
+          <h2 class="t-label hinweis__titel">{titel}</h2>
+          {text}
         </div>
       </div>
     </section>"""
