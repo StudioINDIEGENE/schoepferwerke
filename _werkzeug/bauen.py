@@ -73,7 +73,7 @@ def baue_ueber_mich():
         bausteine.ornament(),
         bausteine.kompetenzen("Ausbildung und Kompetenzen", um.KOENNEN_EINLEITUNG,
                               um.KOENNEN, gruppen=um.KOENNEN_GRUPPEN),
-        bausteine.aufruf(um.AUFRUF_TITEL, um.AUFRUF_TEXT, *um.AUFRUF_KNOPF),
+        bausteine.aufruf(um.AUFRUF_TITEL, um.AUFRUF_TEXT, *um.AUFRUF_KNOPF, betont=True),
     )
     schreibe("ueber-mich.html",
              vorlage.seite("ueber-mich.html", "Über mich", um.BESCHREIBUNG, inhalt))

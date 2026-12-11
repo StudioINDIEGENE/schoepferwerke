@@ -294,9 +294,17 @@ def kompetenzen(titel, einleitung, eintraege, gruppen=None, id=None):
     </section>"""
 
 
-def aufruf(titel, absaetze, knopf_text, knopf_ziel):
-    text = "\n            ".join(f'<p class="auftritt">{a}</p>' for a in absaetze)
-    return f"""    <section class="aufruf">
+def aufruf(titel, absaetze, knopf_text, knopf_ziel, betont=False):
+    """Mit betont=True steht der erste Absatz groß in der Serifenschrift
+    und der letzte als hervorgehobene Frage, wie auf Über mich."""
+    def absatz(i, a):
+        if betont and i == 0:
+            return f'<p class="aufruf__gross auftritt">{a}</p>'
+        if betont and i == len(absaetze) - 1:
+            return f'<p class="aufruf__frage auftritt">{a}</p>'
+        return f'<p class="auftritt">{a}</p>'
+    text = "\n            ".join(absatz(i, a) for i, a in enumerate(absaetze))
+    return f"""    <section class="aufruf{" aufruf--betont" if betont else ""}">
       <div class="bahn aufruf__zeile">
         <div class="s2"></div>
         <div class="s8">

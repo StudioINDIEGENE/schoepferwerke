@@ -2165,3 +2165,47 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
    Fünftel der Breite, aus der Framer-Vorlage übernommen, und wirkte wie
    mittig angefangen. Er beginnt jetzt bündig wie alles andere. */
 .intro { text-indent: 0; }
+
+/* Blassblau auch auf den übrigen Flächen entfernt (11. Dezember 2026):
+   der Aufruf vor den Preisen und auf Über mich, der Haftungshinweis der
+   Angebotsseite und die Schwebefarbe der Programmleiste. Sie stehen jetzt
+   auf dem Papiergrund der Seite. Der Hinweis behält eine feine Linie. */
+.aufruf { background: transparent; }
+.hinweis__innen {
+  background: transparent;
+  outline: 1px solid rgba(46, 50, 49, .14);
+}
+.programm-nav a:hover { background: #ffffff; }
+
+/* Über mich, Schlussaufruf: Der Absatz über die Kohärenz der Seele steht
+   groß in der Serifenschrift, „Bist du bereit?“ darunter kursiv in Grün
+   zwischen zwei feinen Goldlinien. */
+.aufruf--betont .aufruf__innen p.aufruf__gross {
+  max-width: 760px;
+  font-family: var(--serif);
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.38;
+  letter-spacing: -.015em;
+  color: var(--dunkel);
+  text-wrap: balance;
+}
+
+.aufruf--betont .aufruf__innen p.aufruf__frage {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 4px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: 1.2;
+  color: var(--gruen-tief);
+}
+
+.aufruf--betont .aufruf__frage::before,
+.aufruf--betont .aufruf__frage::after {
+  content: "";
+  width: clamp(28px, 4vw, 56px);
+  height: 2px;
+  background: rgba(214, 184, 92, .7);
+}
