@@ -290,6 +290,21 @@ Neu auf den Preiskarten „6 Wochen“ und „13 Wochen“: ein Stempel
 Die Knöpfe „Jetzt buchen“ auf diesen Karten und auf der Angebotsseite
 sind unverändert.
 
+## 11. Dezember 2026, 13 Wochen: körperliche Ebene ergänzt
+
+Von Benjamin angewiesen, Angebotsseite, Block „13 Wochen – Erwacht in
+deiner Seelenmacht“:
+
+    vorher:  … auf allen relevanten Ebenen: energetisch, emotional,
+             zellulär und bewusstseinsbezogen.
+    nachher: … auf allen relevanten Ebenen: energetisch, emotional,
+             zellulär, körperlich und bewusstseinsbezogen.
+
+Benjamin schrieb „zellulär körperliche und bewusstseinsbezogen“. Gesetzt
+ist „körperlich“ ohne Endung und mit Komma, wie die übrigen Glieder der
+Aufzählung. Die ähnliche Aufzählung im Fragenblock („energetisch,
+emotional, zellulär und im Bewusstsein“) ist unverändert.
+
 ## Noch nicht angetastet
 
 - „Direktbuchung möglich“ in der ersten Preiskarte und im Fragenkatalog

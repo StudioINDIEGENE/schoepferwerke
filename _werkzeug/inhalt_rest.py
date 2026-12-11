@@ -62,7 +62,7 @@ ANG_BLOECKE = [
       absaetze=[
         "Diese Begleitung führt dich durch eine vollständige Neuausrichtung deines Systems – hin "
         "zur Verkörperung deines ursprünglichen Selbstes. Ich arbeite mit dir auf allen relevanten "
-        "Ebenen: energetisch, emotional, zellulär und bewusstseinsbezogen.",
+        "Ebenen: energetisch, emotional, zellulär, körperlich und bewusstseinsbezogen.",
         "Alte Strukturen lösen sich, Seelenanteile werden integriert und deine innere Ordnung "
         "richtet sich neu aus. Deine Seelenkraft beginnt sich klar in deinem Leben zu verkörpern – "
         "authentisch und stabil im Alltag.",
