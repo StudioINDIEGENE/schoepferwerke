@@ -434,7 +434,7 @@ def fuss(aktiv):
   </footer>"""
 
 
-def seite(datei, titel, beschreibung, inhalt, mit_faq=True, nach_faq=''):
+def seite(datei, titel, beschreibung, inhalt, mit_faq=True, nach_faq='', aktiv=None):
     """Setzt eine vollständige HTML-Datei zusammen."""
     voll = f"{titel} — {MARKE}" if datei != "index.html" else "Schöpferwerke der Agnes Aichholzer — Selbstermächtigung und Seelenintegration"
     return f"""<!DOCTYPE html>
@@ -472,7 +472,7 @@ def seite(datei, titel, beschreibung, inhalt, mit_faq=True, nach_faq=''):
 
 <a class="sprungmarke" href="#inhalt">Zum Inhalt springen</a>
 
-{kopf(datei, hell=(datei == "index.html"))}
+{kopf(aktiv or datei, hell=(datei == "index.html"))}
 
 <main class="seite" id="inhalt">
 

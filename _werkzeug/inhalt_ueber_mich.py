@@ -53,16 +53,38 @@ GROSSER_SATZ = [
  "Informationsfeld der Seele. Ich sehe was ist.",
 ]
 
+# Werdegang in der Fassung vom 11. Dezember 2026 („Mein Werdegang - für
+# WEBSEITE.docx“). Er ersetzt die bisherige Einleitung, die Ausbildungen
+# darunter bleiben. Die beiden fetten Kernsätze stehen hervorgehoben.
+KOENNEN_WEG_TITEL = "Mein Weg – Von der sichtbaren Architektur zur unsichtbaren Ordnung des Lebens"
 KOENNEN_EINLEITUNG = [
- "Ich habe mich in einer Vielzahl spezialisierter und hochfrequenter Bereiche ausgebildet und "
- "diese Kompetenzen über Jahre hinweg integriert und verfeinert. Durch diese Ausbildungen hat sich "
- "meine eigene spirituelle Entwicklung sehr beschleunigt und was daraus entstanden ist, ist etwas "
- "Kraftvolles. Etwas Eigenes, meine Arbeit der Seelenintegration und Selbstermächtigung.",
- "Ich arbeite im Feld der ganzheitlichen, multidimensionalen Transformationsbegleitung mit einem "
- "klaren Fokus auf die Wiederherstellung der inneren Ordnung, der energetischen Kohärenz und der "
- "ursprünglichen Seelenfrequenz. Meine Spezialisierung umfasst die präzise Wahrnehmung, Analyse "
- "und Neuordnung feinstofflicher Strukturen auf körperlicher, emotionaler, mentaler und "
- "nichtstofflicher Ebene.",
+ "Ich arbeite im Feld der ganzheitlichen, multidimensionalen Transformationsbegleitung mit klarem "
+ "Fokus auf die <strong>Wiederherstellung der inneren göttlichen Ordnung</strong> und der "
+ "<strong>energetischen Kohärenz mit der eigenen ursprünglichen Seelennatur</strong>.",
+ "Ich habe mich in einer Vielzahl spezialisierter Fachbereiche ausgebildet und diese Kompetenzen "
+ "über Jahre hinweg angewandt, integriert und verfeinert. <strong>Dadurch hat sich auch meine "
+ "eigene spirituelle Entwicklung sehr beschleunigt und was daraus entstanden ist, ist etwas "
+ "Kraftvolles. Etwas Eigenes. Meine Arbeit der Seelenintegration und Selbstermächtigung</strong>.",
+ "Mein beruflicher Weg begann mit dem Studium der Innenarchitektur. Doch schon immer galt mein "
+ "Interesse den unsichtbaren Zusammenhängen zwischen der sichtbaren und der nicht sichtbaren Welt."
+ " So spezialisierte ich mich auf Feng Shui und widmete mich intensiven Studienjahren im In- und "
+ "Ausland. Dazu gehörten unter anderem Vaasati, Vastu Shastra, Geomantie und verschiedene "
+ "feinstoffliche Formen der energetischen Raum- und Erdheilung.",
+ "Über viele Jahre beschäftigte ich mich mit der Reinigung und Harmonisierung von Wohnungen, "
+ "Häusern und Grundstücken.",
+ "Doch ich erkannte:",
+ ("merk", "Der Mensch, der diese Räume erschafft und mit Leben erfüllt, muss in diese Arbeit mit "
+          "einbezogen werden. Denn was nützt es, den äußeren Raum zu harmonisieren, wenn der "
+          "Mensch, der darin lebt, selbst noch in alten Mustern, energetischen Verstrickungen und "
+          "inneren Unordnungen gefangen ist?"),
+ "Diese Erkenntnis veränderte meinen Weg und ich erweiterte meinen Blick vom materiellen Raum – "
+ "auf den Menschen und sein Energiefeld. Daraus folgten weitere intensive, begeisterte "
+ "Studienjahre und dieser Weg führte mich durch zahlreiche Fachbereiche der Energiemedizin und "
+ "durch unterschiedliche schamanisch-energetische Arbeitsweisen.",
+ "All diese Erfahrungsräume und Erkenntnisse haben mich zu dem geführt, was heute im Mittelpunkt "
+ "meines Wirkens steht:",
+ ("merk", "Den Mensch auf seinem Weg in die Verbindung mit seinem ursprünglichen göttlichen "
+          "Selbst – seiner wahren Natur – zu begleiten."),
 ]
 
 KOENNEN = [

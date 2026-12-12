@@ -241,14 +241,21 @@ def grosser_satz(absaetze):
     </section>"""
 
 
-def kompetenzen(titel, einleitung, eintraege, gruppen=None, id=None):
+def kompetenzen(titel, einleitung, eintraege, gruppen=None, id=None, weg_titel=None):
     """Die Kompetenzen, in Felder geordnet und fortlaufend nummeriert.
 
     Ohne `gruppen` bleibt es bei der einfachen Liste. Mit `gruppen`
     entsteht je Feld eine Überschrift und darunter ein Raster.
     """
     kennung = f' id="{id}"' if id else ''
-    vor = "\n            ".join(f'<p class="auftritt">{a}</p>' for a in einleitung)
+    def vorabsatz(a):
+        if isinstance(a, tuple) and a[0] == "merk":
+            return f'<p class="koennen__merk auftritt">{a[1]}</p>'
+        return f'<p class="auftritt">{a}</p>'
+    vor = "\n            ".join(vorabsatz(a) for a in einleitung)
+    if weg_titel:
+        vor = (f'<h3 class="koennen__wegtitel auftritt">{weg_titel}</h3>\n            ' + vor
+               + '\n            <div class="koennen__wegende" aria-hidden="true"></div>')
 
     def eintrag(nr, name, text):
         return (f'<article class="koennen__eintrag auftritt">'
@@ -651,48 +658,62 @@ def bildband(bild, alt):
     </div>"""
 
 
-def initiationen(titel, unterzeile, einleitung, wege_titel, wege_absaetze, wege_bild,
-                 studium_titel, merkmale, bruecke, eintraege, schluss, bilder=None):
-    """Die Programme in fünf Schritten: Überschrift mit Unterzeile, Bild neben
-    dem ersten Textabschnitt, drei Merkmale nebeneinander, der Satz, der zu
-    den Karten führt, die Karten selbst und der Schluss."""
+def _knopf(text, ziel, art="gruen", extra=""):
+    return (f'<a class="pille pille--{art} t-label{(" " + extra) if extra else ""}" href="{ziel}">'
+            f'<span class="pille__punkt pille__punkt--b"></span>{text}'
+            f'<span class="pille__punkt pille__punkt--a"></span></a>')
+
+
+def initiationen(titel, unterzeile, einleitung, kopf_bild, wege_titel, wege_absaetze, wege_bild,
+                 studium_titel, merkmale, bruecke, eintraege, schluss):
+    """Die Programme: Überschrift mit Unterzeile und Bild daneben, das Bild
+    von Agnes neben den Meisterwegen, drei Merkmale nebeneinander, der Satz,
+    der zu den Karten führt, die drei Einweihungen als Karten mit Preis und
+    Verweis auf ihre eigene Seite, zuletzt der Schluss mit dem Ornament."""
     wege_text = "".join(f'<p>{a}</p>' for a in wege_absaetze)
     merkmale_html = "\n          ".join(
         f'<li class="merkmal auftritt"><p>{m}</p></li>' for m in merkmale)
-    bilder = bilder or [None] * len(eintraege)
 
-    def kartenbild(b):
-        if not b:
-            return ''
-        return (f'<div class="initiation__bild">'
-                f'{bild_tag(b[0], b[1], 900, 675, "", "lazy", "(max-width: 809px) 92vw, 30vw", False)}'
-                f'</div>')
+    def karte(e):
+        bild = (f'<a class="initiation__bild" href="{e["ziel"]}" tabindex="-1" aria-hidden="true">'
+                f'{bild_tag(e["bild"][0], e["bild"][1], 900, 675, "", "lazy", "(max-width: 809px) 92vw, 30vw", False)}'
+                f'</a>')
+        return (f'<article class="initiation initiation--bild auftritt">{bild}'
+                f'<p class="t-label initiation__nr">{e["nr"]}</p>'
+                f'<h3 class="initiation__titel"><a href="{e["ziel"]}">{e["titel"]}</a></h3>'
+                f'<p class="initiation__original">{e["original"]}</p>'
+                f'<p class="t-klein initiation__text">{e["text"]}</p>'
+                f'<div class="initiation__fuss"><p class="initiation__preis">{e["preis"]}</p>'
+                f'{_knopf("Mehr erfahren", e["ziel"], "weiss", "initiation__knopf")}</div>'
+                f'</article>')
 
-    karten_html = "\n          ".join(
-        f'<article class="initiation{" initiation--bild" if b else ""} auftritt">'
-        f'{kartenbild(b)}'
-        f'<p class="t-label initiation__nr">{nr}</p>'
-        f'<h3 class="initiation__titel">{h}</h3>'
-        f'<p class="t-klein initiation__text">{t}</p>'
-        f'<p class="t-label initiation__stand">{stand}</p>'
-        f'</article>'
-        for (nr, h, t, stand), b in zip(eintraege, bilder))
-    schlusstext = "".join(f'<p class="auftritt">{a}</p>' for a in schluss)
+    karten_html = "\n          ".join(karte(e) for e in eintraege)
+    vor_schluss = "".join(f'<p class="auftritt">{a}</p>' for a in schluss[:-1])
+    letzter = f'<p class="auftritt raeume__letzter">{schluss[-1]}</p>'
     return f"""    <section class="raeume" aria-labelledby="raeume-titel">
-      <div class="raeume__kopf">
-        <h2 class="t-h2 auftritt" id="raeume-titel">{titel}</h2>
-        <p class="raeume__unterzeile auftritt">{unterzeile}</p>
-        <p class="raeume__intro auftritt">{einleitung}</p>
-      </div>
-
-      <div class="bahn raeume__wege">
-        <div class="s4">
-          <figure class="block raeume__bild auftritt">
-            {bild_tag(wege_bild[0], wege_bild[1], 900, 1125, "", "lazy", "(max-width: 809px) 92vw, 34vw", True, 1280)}
-          </figure>
+      <div class="bahn raeume__kopfzeile">
+        <div class="s7">
+          <div class="block raeume__kopf">
+            <h2 class="t-h2 auftritt" id="raeume-titel">{titel}</h2>
+            <p class="raeume__unterzeile auftritt">{unterzeile}</p>
+            <p class="raeume__intro auftritt">{einleitung}</p>
+          </div>
         </div>
         <div class="s1"></div>
-        <div class="s7">
+        <div class="s4">
+          <figure class="block raeume__bild raeume__bild--kopf auftritt">
+            {bild_tag(kopf_bild[0], kopf_bild[1], 900, 1125, "", "lazy", "(max-width: 809px) 92vw, 34vw", True, 1280)}
+          </figure>
+        </div>
+      </div>
+
+      <div class="bahn raeume__wege raeume__wege--quer">
+        <div class="s6">
+          <figure class="block raeume__bild raeume__bild--quer auftritt">
+            {bild_tag(wege_bild[0], wege_bild[1], 900, 675, "", "lazy", "(max-width: 809px) 92vw, 46vw", True, 1200)}
+          </figure>
+        </div>
+        <div class="s6">
           <div class="block raeume__text auftritt">
             <h3 class="t-h4 raeume__zwischentitel">{wege_titel}</h3>
             {wege_text}
@@ -723,9 +744,129 @@ def initiationen(titel, unterzeile, einleitung, wege_titel, wege_absaetze, wege_
         </div>
       </div>
       <div class="raeume__schluss">
-        <div class="raeume__schlusstext">{schlusstext}</div>
+        <div class="raeume__schlusstext">{vor_schluss}
+{ornament()}
+          {letzter}</div>
       </div>
     </section>"""
+
+
+def _bausteine_programm(liste):
+    """Die Absätze einer Programmseite in HTML."""
+    teile = []
+    for art, inhalt in liste:
+        if art == "p":
+            teile.append(f'<p class="auftritt">{inhalt}</p>')
+        elif art == "vers":
+            teile.append(f'<p class="programm__vers auftritt">{inhalt}</p>')
+        elif art == "ruf":
+            teile.append(f'<p class="programm__ruf auftritt">{inhalt}</p>')
+        elif art == "zitat":
+            teile.append(f'<blockquote class="programm__zitat auftritt"><p>{inhalt}</p></blockquote>')
+        elif art == "zwischen":
+            teile.append(f'<p class="t-label programm__zwischen auftritt">{inhalt}</p>')
+        elif art == "liste":
+            punkte = "".join(f'<li>{x}</li>' for x in inhalt)
+            teile.append(f'<ul class="programm__liste auftritt">{punkte}</ul>')
+        elif art == "karten":
+            karten = "".join(f'<article class="programm__karte auftritt"><h3 class="programm__kartentitel">{t}</h3>'
+                             f'<p>{x}</p></article>' for t, x in inhalt)
+            teile.append(f'<div class="programm__karten">{karten}</div>')
+        else:
+            raise ValueError(art)
+    return "\n          ".join(teile)
+
+
+def programmseite(prog, bild, zurueck=("Alle Initiationen", "initiationen.html"),
+                  anfrage="session-buchen.html?begleitung=initiationen"):
+    """Eine Einweihung auf eigener Seite: Kopf mit Bild, der Text, die
+    Stufen als nummerierte Tafeln und am Ende die Einweihung mit Preis."""
+    einstieg = _bausteine_programm(prog["einstieg"]) if prog["einstieg"] else ""
+    einstieg_html = (f"""
+    <section class="bahn programm__abschnitt programm__abschnitt--einstieg">
+      <div class="block programm__spalte">
+          {einstieg}
+      </div>
+    </section>""" if einstieg else "")
+
+    def abschnitt(titel, liste, extra=""):
+        kopf = f'<h2 class="programm__titel auftritt">{titel}</h2>' if titel else ''
+        return f"""
+    <section class="bahn programm__abschnitt{extra}">
+      <div class="block programm__spalte">
+          {kopf}
+          {_bausteine_programm(liste)}
+      </div>
+    </section>"""
+
+    abschnitte = "".join(abschnitt(t, l) for t, l in prog["abschnitte"])
+    stufen = ""
+    if prog["stufen"]:
+        tafeln = []
+        for i, (marke, titel, unter, liste) in enumerate(prog["stufen"], start=1):
+            unter_html = f'<p class="programm__stufenunter">{unter}</p>' if unter else ''
+            tafeln.append(f"""        <article class="programm__stufe auftritt">
+          <p class="programm__stufennr" aria-hidden="true">{i}</p>
+          <div class="programm__stufentext">
+            <p class="t-label programm__stufenmarke">{marke}</p>
+            <h3 class="programm__stufentitel">{titel}</h3>
+            {unter_html}
+            {_bausteine_programm(liste)}
+          </div>
+        </article>""")
+        stufen = f"""
+    <section class="bahn programm__abschnitt programm__abschnitt--stufen">
+      <div class="block programm__stufenkopf">
+        <h2 class="programm__titel auftritt">{prog["stufen_titel"]}</h2>
+      </div>
+      <div class="programm__stufen">
+{chr(10).join(tafeln)}
+      </div>
+    </section>"""
+    nach = "".join(abschnitt(t, l) for t, l in prog["nach_stufen"])
+
+    e = prog["einweihung"]
+    erhaelt = "".join(f'<li>{x}</li>' for x in e["erhaelt"])
+    absaetze = "".join(f'<p>{a}</p>' for a in e["absaetze"])
+    einweihung = f"""
+    <section class="bahn programm__abschnitt programm__abschnitt--einweihung" aria-labelledby="einweihung-titel">
+      <div class="block programm__einweihung auftritt">
+        <p class="t-label programm__einweihungmarke">{e["kopf"]}</p>
+        <h2 class="programm__einweihungtitel" id="einweihung-titel">{e["name"]}</h2>
+        <p class="programm__original">{e["original"]}</p>
+        <p class="programm__einweihunglead">{e["lead"]}</p>
+        <div class="programm__einweihungtext">{absaetze}</div>
+        <p class="t-label programm__zwischen">{e["erhaelt_titel"]}</p>
+        <ul class="programm__liste programm__liste--erhaelt">{erhaelt}</ul>
+        <div class="programm__preiszeile">
+          <p class="programm__preis"><span class="t-label">Investition</span> {e["preis"]}</p>
+          {_knopf("Jetzt anfragen", anfrage)}
+        </div>
+      </div>
+      <p class="programm__zurueck auftritt"><a href="{zurueck[1]}">{zurueck[0]}</a></p>
+    </section>"""
+
+    return f"""    <div class="kopfabstand kopfabstand--klein"></div>
+
+    <header class="bahn programm__kopf">
+      <div class="s7">
+        <div class="block programm__kopftext">
+          <p class="t-label programm__nr auftritt"><a href="initiationen.html">Initiationen</a> · {prog["nr"]}</p>
+          <h1 class="t-h1 programm__h1 auftritt">{prog["titel"]}</h1>
+          <p class="programm__original auftritt">{prog["original"]}</p>
+          <p class="programm__lead auftritt">{prog["lead"]}</p>
+          <p class="programm__kopfpreis auftritt"><span class="t-label">Investition</span> {prog["einweihung"]["preis"]}</p>
+          {_knopf("Jetzt anfragen", anfrage, "gruen", "auftritt")}
+        </div>
+      </div>
+      <div class="s5">
+        <figure class="block programm__bild auftritt">
+          {bild_tag(bild[0], bild[1], 900, 1125, "", "eager", "(max-width: 809px) 92vw, 40vw", True, bild[2])}
+        </figure>
+      </div>
+    </header>
+{einstieg_html}{abschnitte}{stufen}{nach}{einweihung}
+"""
 
 
 # ===================================================================

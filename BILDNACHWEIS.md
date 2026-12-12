@@ -142,11 +142,31 @@ Das stimmt seit heute nicht mehr. Er nennt jetzt die drei verwendeten
 Unsplash-Bilder mit Namen, Pixabay als Quelle der weiteren Landschafts-
 und Naturaufnahmen und die Aufnahmen aus Agnes' eigenem Bestand.
 
+## Von Agnes geliefert am 11. Dezember 2026
+
+Ausgangsdateien in `Bilder Ideen Angebote/Bilder/12-12/` (nicht im
+Repository, liegen lokal).
+
+| Datei (assets/img/web/) | Motiv, Platz | Ausgangsdatei | Herkunft |
+|---|---|---|---|
+| `natur-wasserfall`, `@1800` | Wasserfall im Bergwald (Kopf Initiationen) | `Bild 1 starker Wasserstrom.jpg`, 9504 × 6336 | In den Bilddaten als Urheber und Rechteinhaber Thomas Mittermeier genannt. Plattform nicht bestätigt, laut Benjamin stammen die gelieferten Fremdbilder von Pixabay. |
+| `natur-seeueberlauf`, `@1280` | Seeüberlauf über eine Moosschwelle (Initiationen, neben „Erlesene Programme …“) | `Bild 2 nahes wasser.jpg`, 1280 × 1920 | Pixabay laut Benjamin |
+| `agnes-steinmann`, `@1200` | Agnes mit Hut am Bergsee neben einem Steinmann, Lichtstrahl (Initiationen, „Übermittelte Meisterwege“). Rechts das Geröll hinter ihrem Rücken gekürzt, wie von ihr erbeten. | `Bild 3 von mir.jpeg`, 1600 × 900 | Von Agnes, Privataufnahme |
+| `ini-herzkraft`, `@1280`, `-karte` | Steinmann im klaren Bergsee (Initiation 01) | `die 6 stufen der strahlenden herzkraft.jpg`, 2621 × 3495 | Von Agnes, Herkunft nicht genannt |
+| `ini-aufstieg`, `@1280`, `-karte` | Steinmann im Gegenlicht, Sonnenstern (Initiation 02) | `das kosmische aufstiegssystem.jpg`, 3529 × 5000 | Von Agnes, Herkunft nicht genannt |
+| `ini-urkraft`, `@1024`, `-karte` | Steinmann auf rotem Fels vor verschneiter Kette (Initiation 03) | `die Rückkehr der solaren Urkraft.jpg`, 1920 × 1280 | Pixabay-Format, laut Benjamin Pixabay |
+| `natur-kennenlernen`, `@1800` | Bergsee mit Weidenröschen (Kennenlerngespräch, „das freundlichere Bild“) | `Kennenlerngespräch.jpg`, 8160 × 6120 | Von Agnes, Herkunft nicht genannt |
+
 ## Ersetzt am 12. Dezember 2026
 
 | Datei | Motiv | Quelle | Ersetzt durch |
 |---|---|---|---|
 | `natur-weg-matterhorn` | Wanderweg auf das Matterhorn zu (bisher Buchungsabschnitt) | Pixabay | `natur-steg-see`, von Agnes gewünscht |
+| `natur-bergsee-spiegel` | Bergsee zwischen Felshängen (bisher Kennenlerngespräch) | Pixabay | `natur-kennenlernen`, von Agnes gewünscht |
+| `natur-waldsee` | Waldsee (bisher Kopf Initiationen) | Pixabay | `natur-wasserfall`, laut Agnes' Dokument |
+| `natur-mond` | Vollmond über Becher und Wildem Pfaff (bisher Band auf Initiationen) | Von Agnes | An seiner Stelle steht laut Agnes' Dokument das nahe Wasser |
+| `natur-edelweiss` | Edelweiß, Jan Behnisch, Unsplash (bisher Meisterwege) | Unsplash | `agnes-steinmann`, laut Agnes' Dokument |
+| `natur-heilsteine`, `natur-klangschale`, `natur-steinmaenner` | Bilder der bisherigen drei Karten | Pixabay | Die Bilder der drei Einweihungen |
 
 ## Eigene Bilder
 

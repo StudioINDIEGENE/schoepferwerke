@@ -2416,3 +2416,465 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
 @media (max-width: 1199px) {
   .buchung__weg img { object-position: 50% 55%; }
 }
+
+/* ======================================= Initiationen, 12. Dezember 2026
+   Agnes' neue Fassung: Der Kopf trägt nur noch den Titel über dem
+   Wasserfall. Die Programme beginnen mit Überschrift und Text links, das
+   nahe Wasser rechts. Darunter steht Agnes selbst am Steinmann, quer
+   neben den Meisterwegen. Die drei Einweihungen tragen Preis und Verweis
+   auf ihre eigene Seite. */
+.bildkopf__bild img[src*="natur-wasserfall"] { object-position: 50% 40%; }
+
+.raeume__kopfzeile { align-items: center; }
+
+.raeume__kopfzeile .raeume__kopf {
+  align-items: flex-start;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.raeume__kopfzeile .raeume__intro { max-width: 620px; }
+
+.raeume__wege--quer { align-items: center; gap: clamp(32px, 4vw, 64px); }
+.raeume__wege--quer > .s6 { flex: 1 1 0; min-width: 0; }
+
+.raeume__bild--quer img { aspect-ratio: 4 / 3; object-position: 50% 50%; }
+
+.raeume__perlen {
+  display: block;
+  margin-top: 10px;
+  padding-left: clamp(18px, 2vw, 28px);
+  border-left: 2px solid rgba(214, 184, 92, .55);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(23px, 2.2vw, 30px);
+  line-height: 1.35;
+  color: var(--gruen-tief);
+  text-wrap: pretty;
+}
+
+/* Die Karten der Einweihungen */
+.initiation__titel a { color: inherit; text-decoration: none; }
+.initiation__titel a:hover { color: var(--gruen-tief); }
+.initiation__bild { display: block; }
+.initiation__bild img { transition: transform .8s var(--schwung-aus); }
+.initiation:hover .initiation__bild img { transform: scale(1.03); }
+
+.initiation__original {
+  margin: -6px 0 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--gruen-tief);
+}
+
+.initiation__fuss {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(46, 50, 49, .08);
+}
+
+.initiation__preis {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1;
+  color: var(--dunkel);
+}
+
+/* Schluss: zwischen den beiden Absätzen der Ornament-Trenner, die
+   beiden kurzen Goldstriche um den letzten Absatz entfallen. */
+.raeume__schlusstext .ornament-trenner { margin: clamp(36px, 5vw, 56px) auto 0; }
+.raeume__schlusstext p.raeume__letzter { padding-bottom: 0; }
+.raeume__schlusstext p.raeume__letzter::before,
+.raeume__schlusstext p.raeume__letzter::after { content: none; }
+
+@media (max-width: 1199px) {
+  .initiation__preis { font-size: 24px; }
+  .initiation__original { font-size: 15.5px; }
+}
+
+@media (max-width: 809px) {
+  .raeume__kopfzeile { flex-direction: column; align-items: stretch; gap: 36px; }
+  .raeume__kopfzeile .s1 { display: none; }
+  .raeume__kopfzeile .s7, .raeume__kopfzeile .s4 { flex: 0 0 auto; width: 100%; }
+  .raeume__bild--kopf { max-width: 436px; }
+  .raeume__wege--quer { flex-direction: column; align-items: stretch; }
+  .raeume__wege--quer > .s6 { flex: 0 0 auto; width: 100%; }
+}
+
+@media (min-width: 810px) and (max-width: 1199px) {
+  .raeume__wege--quer { align-items: flex-start; }
+}
+
+/* ==================================== Die Seiten der drei Einweihungen */
+.programm__kopf {
+  align-items: center;
+  gap: clamp(32px, 5vw, 80px);
+  margin-top: clamp(24px, 4vw, 56px);
+}
+
+.programm__kopf > .s7 { flex: 7 1 0; min-width: 0; }
+.programm__kopf > .s5 { flex: 5 1 0; min-width: 0; }
+
+.programm__kopftext { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+
+.programm__nr { color: var(--gruen-tief); }
+.programm__nr a { color: inherit; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+
+.programm__h1 {
+  margin: 0;
+  font-size: clamp(38px, 4.6vw, 64px);
+  line-height: 1.08;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+}
+
+.programm__original {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(19px, 1.6vw, 22px);
+  color: var(--gruen-tief);
+}
+
+.programm__lead {
+  margin: 6px 0 0;
+  max-width: 620px;
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.1vw, 28px);
+  line-height: 1.35;
+  color: var(--dunkel);
+  text-wrap: pretty;
+}
+
+.programm__kopfpreis,
+.programm__preis {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 8px 0 4px;
+  font-family: var(--serif);
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1;
+  color: var(--dunkel);
+}
+
+.programm__kopfpreis .t-label,
+.programm__preis .t-label { color: var(--gruen-tief); font-family: var(--grotesk); }
+
+.programm__bild { margin: 0; }
+
+.programm__bild img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 24px 60px rgba(20, 30, 28, .22);
+}
+
+.programm__abschnitt { margin-top: clamp(72px, 9vw, 128px); }
+
+.programm__spalte,
+.programm__stufenkopf {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.programm__spalte { display: flex; flex-direction: column; gap: 18px; }
+.programm__spalte > p { font-size: 18px; line-height: 1.7; text-wrap: pretty; }
+
+.programm__titel {
+  position: relative;
+  margin: 0 0 10px;
+  padding-top: 22px;
+  font-family: var(--grotesk);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--gruen-tief);
+}
+
+.programm__titel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 56px;
+  height: 2px;
+  background: rgba(214, 184, 92, .7);
+}
+
+.programm__spalte > p.programm__vers,
+.programm__vers {
+  margin: 6px 0;
+  font-family: var(--serif);
+  font-size: clamp(21px, 1.9vw, 25px);
+  line-height: 1.42;
+  color: var(--dunkel);
+}
+
+.programm__spalte > p.programm__ruf,
+.programm__ruf {
+  margin: 14px 0;
+  padding-left: clamp(18px, 2vw, 28px);
+  border-left: 2px solid rgba(214, 184, 92, .55);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(23px, 2.3vw, 31px);
+  line-height: 1.32;
+  color: var(--gruen-tief);
+}
+
+.programm__ruf strong { font-weight: 400; }
+
+.programm__zitat {
+  margin: 0 0 18px;
+  padding: 0;
+}
+
+.programm__zitat p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(26px, 2.8vw, 38px);
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  color: var(--gruen-tief);
+  text-wrap: balance;
+}
+
+.programm__zwischen { margin: 10px 0 -6px; color: var(--gruen-tief); }
+
+.programm__liste {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 4px 0;
+  padding: 0;
+}
+
+.programm__liste li {
+  position: relative;
+  padding-left: 26px;
+  font-size: 17px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.programm__liste li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: .62em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ecdfa8, var(--gold) 55%, #b8983f);
+}
+
+.programm__karten {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 10px 0;
+}
+
+.programm__karte {
+  padding: 26px 26px 28px;
+  border: 1px solid rgba(46, 50, 49, .10);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .7);
+}
+
+.programm__kartentitel {
+  margin: 0 0 10px;
+  font-family: var(--grotesk);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .14em;
+  color: var(--gruen-tief);
+}
+
+.programm__karte p { font-size: 16px; line-height: 1.65; text-wrap: pretty; }
+
+/* Die Stufen als nummerierte Tafeln */
+.programm__stufen {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 960px;
+  margin: 28px auto 0;
+}
+
+.programm__stufe {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 8px 28px;
+  padding: clamp(28px, 3.5vw, 44px);
+  border: 1px solid rgba(46, 50, 49, .08);
+  border-radius: 22px;
+  background: #ffffff;
+}
+
+.programm__stufennr {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 88px;
+  line-height: .9;
+  color: var(--gruen-tief);
+  text-align: center;
+}
+
+.programm__stufentext { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.programm__stufentext > p { font-size: 17px; line-height: 1.7; text-wrap: pretty; }
+.programm__stufenmarke { margin: 0; color: var(--gruen-tief); }
+
+.programm__stufentitel {
+  margin: -4px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(26px, 2.6vw, 34px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+
+.programm__stufentext > p.programm__stufenunter {
+  margin-top: -6px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 21px;
+  line-height: 1.35;
+  color: var(--gruen-tief);
+}
+
+/* Die Einweihung mit Preis */
+.programm__einweihung {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 64px);
+  border-top: 3px solid rgba(214, 184, 92, .8);
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 20px 60px rgba(20, 30, 28, .08);
+}
+
+.programm__einweihungmarke { margin: 0; color: var(--gruen-tief); }
+
+.programm__einweihungtitel {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(30px, 3.4vw, 46px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.programm__einweihunglead {
+  margin: 4px 0 6px;
+  font-family: var(--serif);
+  font-size: clamp(21px, 2vw, 26px);
+  line-height: 1.38;
+  color: var(--dunkel);
+  text-wrap: pretty;
+}
+
+.programm__einweihungtext { display: flex; flex-direction: column; gap: 14px; }
+.programm__einweihungtext p { font-size: 17px; line-height: 1.7; text-wrap: pretty; }
+.programm__einweihung .programm__zwischen { margin: 12px 0 0; }
+
+.programm__preiszeile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 28px;
+  width: 100%;
+  margin-top: 14px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(46, 50, 49, .10);
+}
+
+.programm__zurueck {
+  max-width: 900px;
+  margin: 28px auto 0;
+  text-align: center;
+}
+
+.programm__zurueck a {
+  color: var(--gruen-tief);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+@media (max-width: 809px) {
+  .programm__kopf { flex-direction: column; align-items: stretch; }
+  .programm__kopf > .s7, .programm__kopf > .s5 { flex: 0 0 auto; width: 100%; }
+  .programm__bild { max-width: 460px; }
+  .programm__karten { grid-template-columns: minmax(0, 1fr); }
+  .programm__stufe { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 26px 22px 28px; }
+  .programm__stufennr { font-size: 60px; text-align: left; }
+  .programm__spalte > p { font-size: 17px; }
+}
+
+/* ============================== Über mich: Werdegang, 12. Dezember 2026 */
+.koennen__wegtitel {
+  margin: 0 0 6px;
+  font-family: var(--serif);
+  font-size: clamp(28px, 2.8vw, 38px);
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: -.02em;
+  color: var(--dunkel);
+  text-wrap: balance;
+}
+
+.koennen__spalte p.koennen__merk {
+  margin: 10px 0;
+  padding-left: clamp(18px, 2vw, 28px);
+  border-left: 2px solid rgba(214, 184, 92, .55);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1.34;
+  color: var(--gruen-tief);
+  text-wrap: pretty;
+}
+
+.koennen__wegende { height: clamp(16px, 2vw, 28px); }
+
+/* Die Ziffern der Ausbildungen standen in Ocker, sie folgen jetzt dem
+   tiefen Türkis wie alle anderen Ziffern der Seite. */
+.koennen__nr { color: var(--gruen-tief); }
+
+/* Kennenlerngespräch: der Bergsee mit Weidenröschen */
+.angebot__bild img[src*="natur-kennenlernen"] { object-position: 50% 62%; }
+
+/* Die Abschnitte der Programmseiten stehen untereinander, nicht in der
+   Zeile der Bahn. */
+.programm__abschnitt { flex-direction: column; align-items: stretch; }
+.programm__stufentext > p.programm__vers { font-size: clamp(20px, 1.8vw, 24px); line-height: 1.42; margin: 4px 0; }
+.programm__stufentext > p.programm__ruf { font-size: clamp(22px, 2.1vw, 28px); line-height: 1.32; }
+.programm__karten { align-items: stretch; }

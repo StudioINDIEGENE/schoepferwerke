@@ -24,6 +24,8 @@ import inhalt_recht as recht
 import inhalt_ueber_mich as um
 import inhalt_start as st
 import inhalt_rest as re_
+import inhalt_initiationen as ini
+from urllib.parse import quote
 
 
 def schreibe(datei, text):
@@ -72,7 +74,8 @@ def baue_ueber_mich():
         bausteine.grosser_satz(um.GROSSER_SATZ),
         bausteine.ornament(),
         bausteine.kompetenzen("Ausbildung und Kompetenzen", um.KOENNEN_EINLEITUNG,
-                              um.KOENNEN, gruppen=um.KOENNEN_GRUPPEN),
+                              um.KOENNEN, gruppen=um.KOENNEN_GRUPPEN,
+                              weg_titel=um.KOENNEN_WEG_TITEL),
         bausteine.aufruf(um.AUFRUF_TITEL, um.AUFRUF_TEXT, *um.AUFRUF_KNOPF, betont=True),
     )
     schreibe("ueber-mich.html",
@@ -166,20 +169,29 @@ def baue_angebote():
 
 def baue_initiationen():
     inhalt = bausteine.inhaltsseite(
-        bausteine.bildkopf(re_.INI_BILD, re_.INI_LABEL, re_.INI_TITEL,
-                           re_.INI_KOPFTEXT, re_.INI_SCHILD, mitte=True,
-                           untertitel=re_.INI_UNTERTITEL),
+        bausteine.bildkopf(re_.INI_BILD, None, re_.INI_TITEL, [], mitte=True),
         bausteine.leitsatz(re_.INI_LK_LABEL, re_.INI_LK_TEXT),
-        bausteine.bildband(re_.INI_MOND, re_.INI_MOND_ALT),
         bausteine.initiationen(re_.INI_PROGRAMME_TITEL, re_.INI_PROGRAMME_UNTERZEILE,
-                               re_.INI_PROGRAMME_EINLEITUNG,
+                               re_.INI_PROGRAMME_EINLEITUNG, re_.INI_PROGRAMME_BILD,
                                re_.INI_WEGE_TITEL, re_.INI_WEGE_TEXT, re_.INI_WEGE_BILD,
                                re_.INI_STUDIUM_TITEL, re_.INI_STUDIUM, re_.INI_BRUECKE,
-                               re_.INI_KARTEN, re_.INI_SCHLUSS,
-                               bilder=re_.INI_KARTEN_BILDER),
+                               re_.INI_EINWEIHUNGEN, re_.INI_SCHLUSS),
     )
     schreibe("initiationen.html",
              vorlage.seite("initiationen.html", "Initiationen", re_.INI_BESCHREIBUNG, inhalt))
+
+    # Jede Einweihung auf ihrer eigenen Seite
+    for prog, karte in zip(ini.PROGRAMME, re_.INI_EINWEIHUNGEN):
+        assert prog["datei"] == karte["ziel"]
+        beschreibung = (f'{prog["titel"]} ({prog["original"]}), eine Einweihung von Agnes '
+                        f'Aichholzer. {prog["lead"]}')
+        schreibe(prog["datei"],
+                 vorlage.seite(prog["datei"], prog["titel"], beschreibung,
+                               bausteine.programmseite(
+                                   prog, karte["seitenbild"],
+                                   anfrage="session-buchen.html?begleitung=initiationen&amp;einweihung="
+                                           + quote(prog["titel"])),
+                               mit_faq=False, aktiv="initiationen.html"))
 
 
 def baue_schoepferwerke():

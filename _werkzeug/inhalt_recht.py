@@ -278,7 +278,6 @@ IMPRESSUM = [
   ("ul", [
     "Seebensee (Startseite): Daniel Jacob",
     "Drei Zinnen unter der Milchstraße (Die Schöpferwerke): Jan Valečka",
-    "Edelweiß auf dunklem Fels (Initiationen): Jan Behnisch",
   ]),
   ("p", "Lizenztext: <a href=\"https://unsplash.com/de/lizenz\" rel=\"noopener noreferrer\" "
         "target=\"_blank\">unsplash.com/de/lizenz</a>"),
@@ -286,6 +285,7 @@ IMPRESSUM = [
         "Pixabay-Inhaltslizenz, die eine kommerzielle Nutzung ohne Namensnennung erlaubt."),
   ("p", "Lizenztext: <a href=\"https://pixabay.com/de/service/license-summary/\" "
         "rel=\"noopener noreferrer\" target=\"_blank\">pixabay.com/de/service/license-summary</a>"),
+  ("p", "Der Wasserfall im Bergwald (Initiationen) ist eine Aufnahme von Thomas Mittermeier."),
   ("lead", "Private Aufnahmen:", "Die Porträts von Agnes Aichholzer und die Aufnahmen aus ihrem "
                                  "eigenen Bestand dürfen nicht ohne schriftliche Zustimmung "
                                  "verwendet werden."),

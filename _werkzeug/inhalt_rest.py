@@ -74,7 +74,7 @@ ANG_BLOECKE = [
       eckdaten=[("Dauer", "13 Wochen"), ("Deine Investition", "5.500 Euro")],
       knopf=("Jetzt anfragen", "session-buchen.html")),
 
- dict(kennung="kennenlernen", bild="natur-bergsee-spiegel",
+ dict(kennung="kennenlernen", bild="natur-kennenlernen",
       titel="Kennenlerngespräch – dein erster Schritt. <span class=\"akzent\">Bewusst</span>",
       unterzeile="Ein klar gehaltener Raum für unsere erste Begegnung.",
       absaetze=[
@@ -116,42 +116,33 @@ ANG_HINWEIS = [
 # und bleiben, wie sie waren. Was sich im Wortlaut geändert hat, steht in
 # WORTLAUT.md.
 
-INI_BESCHREIBUNG = ("Initiationen und Entfaltungsräume von Agnes Aichholzer. Begleitete Programme "
-                    "zum Lichtkörperprozess, derzeit in Vorbereitung.")
+INI_BESCHREIBUNG = ("Kraftvolle Initiationen und erlesene Programme im Selbststudium von Agnes "
+                    "Aichholzer: drei Einweihungssysteme mit persönlicher Einweihung über Zoom.")
 
-INI_BILD = "natur-waldsee"
-INI_LABEL = "Vorschau kommender Räume"
-INI_TITEL = "Initiationen und Entfaltungsräume"
-INI_UNTERTITEL = "Wege der Rückkehr"
-INI_KOPFTEXT = [
- "Diese Initiationen und Programme sind kein klassischer „Onlinekurs“, kein weiteres Format im "
- "Markt der Möglichkeiten. Es sind klar strukturierte Wege der Rückkehr in deine ursprüngliche "
- "Wahrheit, in deine Essenz, deine Kraft – in dein Licht und in die Liebe.",
- "Denn dieses Licht, das aus der eigenen Quelle schöpft, authentisch in sich selbst sowie im "
- "kosmisch-irdischen verankert ist und dem Göttlichen innig zugewandt bleibt, wird jetzt auf "
- "dieser Welt so dringend gebraucht.",
-]
-INI_SCHILD = "Programme in Vorbereitung"
+# Fassung vom 11. Dezember 2026 („INITIATIONEN - Erlesene Programme für
+# Selbstermächtigung-1.docx“). Agnes hat darin auch die Bilder und die
+# Hervorhebungen festgelegt. Marke und Schild des Kopfs („Vorschau
+# kommender Räume“, „Programme in Vorbereitung“) entfallen, seit die drei
+# Einweihungen buchbar sind.
+INI_BILD = "natur-wasserfall"
+INI_TITEL = "Kraftvolle Initiationen und erlesene Programme im Selbststudium"
 
-# Der letzte Satz des zweiten Absatzes steht als Merkzeile für sich, im
-# selben Format wie die hervorgehobenen Sätze auf Über mich und
-# Schöpferwerke. Im Dokument schließt er den Absatz ab.
+# Der zweite Absatz soll laut Agnes vergrößert hervorgehoben stehen.
 INI_LK_LABEL = "Lichtkörperprozess"
 INI_LK_TEXT = [
  "Hier findest du Wege und Werkzeuge – sie alle dienen dem <strong>Lichtkörperprozess</strong>: "
  "damit du deinen physischen Körper vollständig bewohnst, deine Schöpferkraft nutzt und aus deiner"
- " eigenen Quelle wirkst.",
- "Wenn dein Lichtkörper kohärent ist, wird dein physischer Körper tragfähig für höhere Frequenzen."
- " Dein Wirken wird klar und deine Seelenmission lebbar.",
- ("merk", "Das ist kein Luxus – es ist die Grundarchitektur deiner individuellen Freiheit."),
+ " eigenen Quelle heraus wirkst. Selbstbestimmt und frei.",
+ ("merk", "Erst wenn dein Lichtkörper kohärent ist, wird dein physischer Körper tragfähig für "
+          "höhere Frequenzen. Dein Wirken wird klar und deine Seelenmission lebbar."),
+ "Diese hier angebotenen Initiationen und Programme sind kein klassischer „Onlinekurs“, kein "
+ "weiteres Format im Markt der Möglichkeiten. Es sind klar strukturierte Wege in deine "
+ "ursprüngliche Wahrheit, in deine Essenz, deine Kraft – in dein Licht und in die Liebe.",
 ]
 
-# Vollmond über Wildem Pfaff und Becher mit dem Becherhaus, Stubaier Alpen.
-# Von Agnes geliefert, steht als ruhiges Band zwischen den beiden Kapiteln.
-INI_MOND = "natur-mond"
-INI_MOND_ALT = "Vollmond über verschneiten Gipfeln der Stubaier Alpen im Abendlicht"
-
-INI_PROGRAMME_TITEL = "Erlesene Programme für Selbstermächtigung, Kohärenz und Verkörperung"
+INI_PROGRAMME_TITEL = "Erlesene Programme für Selbstermächtigung, Kohärenz und verkörperte Schöpferkraft"
+INI_PROGRAMME_BILD = ("natur-seeueberlauf",
+                      "Klares Wasser fließt über eine Moosschwelle aus einem stillen Bergsee")
 # Die Spanne hält den zweiten Halbsatz beim Umbruch zusammen, das geschützte
 # Leerzeichen bindet den Gedankenstrich an „gehst“. So bricht die Zeile
 # hinter dem Strich und nicht nach „in“. Am Wortlaut ändert das nichts.
@@ -163,7 +154,10 @@ INI_PROGRAMME_EINLEITUNG = (
  " zu erfahren und zu leben, sowie neue spirituelle Fähigkeiten zu erlernen.")
 
 INI_WEGE_TITEL = "Übermittelte Meisterwege – persönlich durch mich zugänglich"
-INI_WEGE_BILD = ("natur-edelweiss", "Ein einzelnes Edelweiß leuchtet auf dunklem Fels")
+INI_WEGE_BILD = ("agnes-steinmann",
+                 "Agnes Aichholzer sitzt mit Hut am Ufer eines Bergsees neben einem Steinmann, "
+                 "über dem Wasser ein Lichtstrahl")
+# Der zweite Absatz soll laut Agnes vergrößert und hervorgehoben stehen.
 INI_WEGE_TEXT = [
  "Durch meine langjährige Erfahrung mit verschiedenen feinstofflichen Ebenen und meine eigene "
  "Schulung in unterschiedlichen Energiesystemen erhalten diese Programme einen klaren, "
@@ -171,9 +165,9 @@ INI_WEGE_TEXT = [
  "viele Jahre gewachsenen Erfahrungsschatzes, in den wertvolle Übermittlungen verschiedener "
  "Meister, Schamanen und Lehrer metaphysischer Traditionen eingeflossen sind und die ich hier für "
  "euch zusammengeführt habe und in ihrer reinen, originalen Form weitergebe.</strong>",
- "Es sind Kostbarkeiten – Perlen der spirituellen Welt – und nur jenen zugänglich, die dafür "
- "bereit sind. Und wenn du bis hierher auf meiner Seite gefunden hast, dann gehörst du bestimmt "
- "dazu.",
+ '<span class="raeume__perlen">Es sind Kostbarkeiten – Perlen der spirituellen Welt – und nur '
+ "jenen zugänglich, die dafür bereit sind. Und wenn du bis hierher auf meiner Seite gefunden hast,"
+ " dann gehörst du bestimmt dazu.</span>",
 ]
 
 # Drei Absätze, drei Merkmale der Programme. Der vierte Absatz des
@@ -200,31 +194,42 @@ INI_BRUECKE = (
  "deine eigene Tiefe zu betreten, deine Kraft neu zu erfahren und das in die Welt zu bringen, was "
  "nur durch dich geboren werden kann.")
 
-# Bilder der drei Initiationen, in derselben Reihenfolge
-INI_KARTEN_BILDER = [
- ("natur-heilsteine", "Farbige Heilsteine im Bogen auf einer Baumscheibe"),
- ("natur-klangschale", "Klangschale auf moosigen Steinen an einer Quelle"),
- ("natur-steinmaenner", "Steinmänner auf einer Hochfläche unter blauem Himmel"),
+# Die drei Einweihungen. Titel, englischer Name, Kurztext und Preis stehen
+# wortgleich in Agnes' Dokumenten, der Kurztext ist jeweils die Leitzeile
+# ihres Abschnitts „Deine Einweihung“. Die Bilder hat sie mitgeschickt.
+INI_EINWEIHUNGEN = [
+ dict(nr="Initiation 01", ziel="initiation-herzkraft.html",
+      titel="Die sechs Stufen der strahlenden Schöpferkraft deines Herzens",
+      original="Anahata Radiant Core Systems",
+      text="Sechs energetische Ebenen. Ein strahlender Herz-Kern. Es ist die Rückkehr in die "
+           "Kohärenz deiner ursprünglichen Schöpferkraft.",
+      preis="1.200 €",
+      bild=("ini-herzkraft-karte", "Steinmann im klaren Wasser eines Bergsees vor bewaldeten Hängen"),
+      seitenbild=("ini-herzkraft", "Steinmann im klaren Wasser eines Bergsees vor bewaldeten Hängen", 1280)),
+ dict(nr="Initiation 02", ziel="initiation-aufstiegssystem.html",
+      titel="Kosmisches Aufstiegssystem",
+      original="Celestial Axis Ascension System",
+      text="Fünf energetische Ebenen. Eine vertikale Achse. Die Rückkehr in die Kohärenz deines "
+           "höheren Bewusstseins.",
+      preis="1.000 €",
+      bild=("ini-aufstieg-karte", "Hoher Steinmann im Gegenlicht, die Sonne strahlt durch die Steine"),
+      seitenbild=("ini-aufstieg", "Hoher Steinmann im Gegenlicht, die Sonne strahlt durch die Steine", 1280)),
+ dict(nr="Initiation 03", ziel="initiation-solare-urkraft.html",
+      titel="Die Rückkehr in deine solare Urkraft",
+      original="Sirian Solar Activation",
+      text="Vier energetische Prinzipien. Eine solare Achse. Die Rückkehr in deine innere Autorität, "
+           "souveräne Strahlkraft und schöpferische Kohärenz.",
+      preis="888 €",
+      bild=("ini-urkraft-karte", "Steinmann auf rotem Fels vor einer verschneiten Bergkette"),
+      seitenbild=("ini-urkraft", "Steinmann auf rotem Fels vor einer verschneiten Bergkette", 1024)),
 ]
 
-INI_KARTEN = [
- ("Initiation 01", "Lichtkörper-Kohärenz",
-  "Ein Raum für innere Ordnung, körperliche Verankerung und das bewusste Bewohnen deiner eigenen "
-  "Frequenz.", "In Vorbereitung"),
- ("Initiation 02", "Quelle und Seelenmission",
-  "Ein geführter Weg zurück in deine ursprüngliche Wahrheit — damit dein Wirken klarer und deine "
-  "Seelenmission lebbarer wird.", "Kommt bald"),
- ("Initiation 03", "Verankerung der Seelengröße",
-  "Für Menschen, die bereit sind, selbstermächtigt in innere Stabilität, Verkörperung und "
-  "schöpferische Präsenz zu gehen.", "In Vorbereitung"),
-]
-
+# Der Absatz „All die lichtvollen Menschen …“ ist auf Agnes' Wunsch
+# gestrichen. Zwischen den beiden verbleibenden Absätzen steht der
+# Ornament-Trenner, Strich mit Punkt wie auf den anderen Seiten.
 INI_SCHLUSS = [
  "Fühle dich eingeladen, diesen Raum für dich zu nutzen – als Segen für dich und für das, was "
  "durch dich in die Welt geboren werden möchte.",
- "All die lichtvollen Menschen, die jetzt inkarniert sind, um in diesem großen kosmischen "
- "Entwicklungsprozess mitzuwirken, sind aufgerufen, ihre Seelennatur zu leben – dem Ausdruck zu "
- "verleihen, was ihnen innewohnt.",
  "Ich begleite diese Räume persönlich. Sie erfordern deinen Einsatz und den klaren Willen, "
  "selbstermächtigt in deine Seelengröße, innere Verankerung und Stabilität zu gehen.",
 ]

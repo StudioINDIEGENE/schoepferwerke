@@ -314,6 +314,88 @@ beiden Angebotsblöcken, dort vorher „Jetzt buchen (2.500 €)“ und „Jetzt
 buchen (5.500 €)“. Der Preis steht im Block weiter unter „Deine
 Investition“. Die 1:1 Session behält „Jetzt buchen“.
 
+## 12. Dezember 2026, Initiationen in Agnes' neuer Fassung
+
+Quelle: „INITIATIONEN - Erlesene Programme für Selbstermächtigung-1.docx“
+mit Agnes' Anmerkungen im Text. Umgesetzt:
+
+- Kopf: Titel jetzt „Kraftvolle Initiationen und erlesene Programme im
+  Selbststudium“ (vorher „Initiationen und Entfaltungsräume“). Marke
+  „Vorschau kommender Räume“, Untertitel „Wege der Rückkehr“ und Schild
+  „Programme in Vorbereitung“ entfallen. Die Programme sind buchbar, der
+  Hinweis wäre falsch.
+- Lichtkörperprozess: „… aus deiner eigenen Quelle heraus wirkst.
+  Selbstbestimmt und frei.“ (vorher „aus deiner eigenen Quelle wirkst.“).
+  Zweiter Absatz beginnt mit „Erst wenn …“ (vorher „Wenn …“) und steht auf
+  Agnes' Wunsch vergrößert hervorgehoben.
+- Gestrichen, weil nicht mehr im Dokument: „Das ist kein Luxus – es ist
+  die Grundarchitektur deiner individuellen Freiheit.“ und der Absatz
+  „Denn dieses Licht, das aus der eigenen Quelle schöpft …“.
+- Der Absatz „Diese Initiationen und Programme sind kein klassischer
+  ‚Onlinekurs‘ …“ heißt jetzt „Diese hier angebotenen Initiationen …“ und
+  „klar strukturierte Wege in deine ursprüngliche Wahrheit“ (vorher „Wege
+  der Rückkehr in deine …“). Er steht unter dem Lichtkörperprozess.
+- Überschrift der Programme: „… Kohärenz und verkörperte Schöpferkraft“
+  (vorher „… Kohärenz und Verkörperung“).
+- „Es sind Kostbarkeiten – Perlen der spirituellen Welt …“ steht auf
+  Agnes' Wunsch vergrößert hervorgehoben.
+- Schluss: „All die lichtvollen Menschen …“ auf Agnes' Wunsch gestrichen.
+  Zwischen den beiden übrigen Absätzen steht der Ornament-Trenner (Strich
+  mit Punkt) statt der beiden kurzen Goldstriche.
+- Die drei Karten „Lichtkörper-Kohärenz“, „Quelle und Seelenmission“,
+  „Verankerung der Seelengröße“ mit „In Vorbereitung“/„Kommt bald“ sind
+  ersetzt durch die drei Einweihungen aus Agnes' Dokumenten, je mit
+  englischem Namen, Leitzeile, Preis und „Mehr erfahren“.
+- Unverändert und weiter offen: „die ich hier für euch zusammengeführt
+  habe“ (sonst „du“), Komma vor „sowie“.
+
+## 12. Dezember 2026, die drei Einweihungen auf eigenen Seiten
+
+Quellen: „Die 6 Stufen der strahlenden Herzkraft.docx“, „Kosmisches
+Aufstiegssystem.docx“, „Die Rückkehr deiner solaren Urkraft.docx“. Der
+Text steht wortgetreu in `_werkzeug/inhalt_initiationen.py`, Fett und
+Zeilenumbrüche wie im Dokument. Angepasst beim Übertragen:
+
+- Großschreibung: Seitentitel und Einweihungsnamen in normaler Schreibung
+  („Die Rückkehr in deine solare Urkraft“ statt „DIE RÜCKKEHR IN DEINE
+  SOLARE URKRAFT“, „Das kosmische Aufstiegssystem“ statt „DAS KOSMISCHE
+  AUFSTIEGSSYSTEM“). Ebenso die fünf Stufentitel des Aufstiegssystems,
+  „Vishuddha Reinigungsfeld“ usw., „Himmlischen Triade“ groß wie im Text
+  „Himmlische Achse“. Abschnittsüberschriften bleiben in Versalien, wie
+  Agnes sie gesetzt hat.
+- Die englischen Namen stehen ohne Klammern und in normaler Schreibung
+  unter dem Titel („Celestial Axis Ascension System“ statt
+  „( CELESTIAL AXIS ASCENSION SYSTEM )“).
+- Stufentitel des Aufstiegssystems: „1. STUFE — VISHUDDHA …“ ist geteilt
+  in die Marke „1. Stufe“ und den Titel.
+- Herzkraft, Ebene VI: Zwischen „… energetischen Sonne.“ und „Dein
+  Mittelpunkt.“ standen im Dokument viele Leerzeichen. Gesetzt als
+  Zeilenumbruch.
+- Herzkraft, Kopf: Der Seitentitel lautet wie die Überschrift des
+  Dokuments, die Leitzeile („Sechs energetische Ebenen …“) steht darunter.
+- „INVESTITION: 1.200 €“ steht als „Investition 1.200 €“ in Kopf und
+  Einweihungskasten, ebenso 1.000 € und 888 €.
+- Inhaltlich zu klären: Die Leitzeile der Herzkraft heißt „Es ist die
+  Rückkehr …“, die beiden anderen „Die Rückkehr …“ ohne „Es ist“.
+  Belassen. Im Aufstiegssystem „erlebt der Praktizierende“, sonst
+  „Teilnehmerin“. Belassen.
+- „Jetzt anfragen“ führt zum Formular, „Initiationen mit Selbststudium“
+  ist vorgewählt und die Nachricht beginnt mit „Einweihung: …“.
+
+## 12. Dezember 2026, Werdegang auf Über mich
+
+Quelle: „Mein Werdegang - für WEBSEITE.docx“. Die bisherige Einleitung
+über den Ausbildungen („Ich habe mich in einer Vielzahl spezialisierter
+und hochfrequenter Bereiche …“, „Ich arbeite im Feld …“) ist ersetzt
+durch den neuen Text mit der Überschrift „Mein Weg – Von der sichtbaren
+Architektur zur unsichtbaren Ordnung des Lebens“ (im Dokument in
+Versalien). Die Ausbildungen darunter sind unverändert. Die beiden fetten
+Kernsätze („Der Mensch, der diese Räume erschafft …“ und „Den Mensch auf
+seinem Weg …“) stehen hervorgehoben. Die Bindestriche mit Leerzeichen
+(„vom materiellen Raum - auf den Menschen“, „Selbst - seiner wahren Natur
+-“) sind als Gedankenstriche gesetzt. Offen: „Den Mensch auf seinem Weg
+…“, grammatisch wäre „Den Menschen“. Belassen.
+
 ## Noch nicht angetastet
 
 - „Direktbuchung möglich“ in der ersten Preiskarte und im Fragenkatalog

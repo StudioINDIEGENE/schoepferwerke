@@ -219,3 +219,17 @@
   window.addEventListener("resize", pruefen, { passive: true });
   pruefen();
 })();
+
+/* Anfrage von einer Einweihung: Im Formular ist „Initiationen mit
+   Selbststudium“ vorgewählt, und die Nachricht nennt die Einweihung,
+   von deren Seite die Anfrage kommt. Ein schon geschriebener Text wird
+   nicht überschrieben. */
+(function () {
+  var p = new URLSearchParams(window.location.search);
+  if (p.get("begleitung") !== "initiationen") return;
+  var wahl = document.querySelector('input[name="Begleitung"][value^="Initiationen"]');
+  if (wahl) wahl.checked = true;
+  var name = p.get("einweihung");
+  var feld = document.getElementById("b-text");
+  if (name && feld && !feld.value) feld.value = "Einweihung: " + name;
+})();
