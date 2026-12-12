@@ -2323,3 +2323,96 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
 
 .raeume__schlusstext p:last-child::before { top: 0; }
 .raeume__schlusstext p:last-child::after { bottom: 0; }
+
+/* ===================================== Kopf, 12. Dezember 2026
+   Rückmeldung von Agnes: Die Wortmarke steht im Goldocker des Knopfs
+   „Session buchen“, fetter und größer, der Zusatz in der Schriftfarbe
+   der Leiste. Für Schrift auf Papier ist der Ocker eine Spur tiefer
+   gestellt (3,2 zu 1 statt 2,4 zu 1), damit er als Ocker liest und
+   trotzdem klar steht. Das Zeichen ist ein Kreis mit vollem Punkt. */
+.kopf .wortmarke,
+.kopf--fest .wortmarke { color: var(--dunkel); }
+
+.wortmarke__name {
+  color: #b0802a;
+  font-weight: 700;
+  font-size: 31px;
+  letter-spacing: .045em;
+}
+
+.wortmarke__zusatz {
+  color: var(--dunkel);
+  font-weight: 600;
+  font-size: 12.5px;
+  letter-spacing: .07em;
+}
+
+@media (max-width: 1199px) {
+  .wortmarke__name { font-size: 26px; }
+  .wortmarke__zusatz { font-size: 11.5px; }
+}
+
+@media (max-width: 359px) {
+  .wortmarke__name { font-size: 22px; }
+  .wortmarke__zusatz { font-size: 10.5px; }
+}
+
+/* Über dem dunklen Bild der Startseite, solange nicht gescrollt ist */
+@media (min-width: 1200px) {
+  .kopf--hell:not(.kopf--fest) .wortmarke { color: rgba(255, 255, 255, .92); }
+  .kopf--hell:not(.kopf--fest) .wortmarke__name { color: #dcae52; }
+  .kopf--hell:not(.kopf--fest) .wortmarke__zusatz { color: rgba(255, 255, 255, .92); }
+}
+
+/* Das Zeichen: ein klarer Kreis, in der Mitte ein voll ausgemalter Punkt */
+.logo { width: 40px; height: 40px; }
+
+.logo__ring,
+.kopf--fest .logo__ring,
+.kopf--hell .logo__ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid #b0802a;
+  box-shadow: 0 1px 3px rgba(169, 128, 40, .22);
+}
+
+.logo__punkt {
+  position: static;
+  inset: auto;
+  width: 10px;
+  height: 10px;
+  background: #b0802a;
+  box-shadow: none;
+}
+
+@media (min-width: 1200px) {
+  .kopf--hell:not(.kopf--fest) .logo__ring { border-color: #dcae52; }
+  .kopf--hell:not(.kopf--fest) .logo__punkt { background: #dcae52; }
+}
+
+/* Die Ziffern im Ablauf und die Anführungszeichen der Stimmen standen
+   noch im hellen Grün der Vorlage, sie folgen jetzt dem tiefen Türkis. */
+.rolle__fenster,
+.schritt__mini,
+.stimme__zeichen { color: var(--gruen-tief); }
+
+/* Kundenstimmen: alle Kacheln gleich groß. Der organische Versatz der
+   mittleren Spalte entfällt, jede Zeile ist so hoch wie die höchste
+   Stimme, der Name steht immer unten. */
+.stimmen__gitter {
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+}
+
+.stimmen__gitter .stimme:nth-child(3n+2) { margin-top: 0; }
+
+/* Das Bild neben „Veränderung beginnt…“ ist jetzt der Steg am Bergsee,
+   ein Querformat. Am Desktop zeigt der Hochformatausschnitt Frau, Steg
+   und beide Gipfel, darunter der Querausschnitt. */
+.buchung__weg img { object-position: 50% 50%; }
+@media (max-width: 1199px) {
+  .buchung__weg img { object-position: 50% 55%; }
+}

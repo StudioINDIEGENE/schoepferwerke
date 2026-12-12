@@ -740,7 +740,7 @@ def buchung(label, titel, unterzeile, einleitung, absaetze, wege_titel, wege, ma
     text = "".join(f'<p>{a}</p>' for a in absaetze)
     # Das Wegbild steht neben dem Titel, Agnes' Gruß links neben dem Formular.
     wegbild = (f'<figure class="buchung__weg auftritt">'
-               f'{bild_tag(bild[0], bild[1], 853, 1066, "", "lazy", "(max-width: 1199px) 92vw, 340px", False)}'
+               f'{bild_tag(bild[0], bild[1], 900, 600, "", "lazy", "(max-width: 1199px) 92vw, 640px", True)}'
                f'</figure>' if bild else '')
     grussbild = (f'\n          <figure class="block buchung__gruss auftritt">'
                  f'{bild_tag(gruss[0], gruss[1], 1104, 1472, "", "lazy", "(max-width: 1199px) 80vw, 400px", True, 1104)}'

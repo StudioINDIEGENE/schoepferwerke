@@ -52,7 +52,7 @@ Namen.
 | `natur-heilsteine` | Farbige Steine im Bogen auf einer Baumscheibe (Initiation 01) | `initiationen 7.png`, 1920 × 1280 | Pixabay, wirkt KI-erzeugt |
 | `natur-klangschale` | Klangschale auf Moossteinen an einer Quelle (Initiation 02) | `initiationen 9.jpg`, 1920 × 1247 | Pixabay, wirkt KI-erzeugt |
 | `natur-steinmaenner` | Steinmänner auf einer Hochfläche (Initiation 03) | `initiationen 5.jpg`, 1920 × 1440 | Pixabay |
-| `natur-weg-matterhorn` | Wanderweg auf das Matterhorn zu (Buchungsabschnitt, neben dem Titel „Veränderung beginnt …“) | `veränderung_beginnt_…_loszugehen.jpg`, 853 × 1280 | Pixabay |
+| `natur-steg-see`, `@1800` | Frau am Ende eines Holzstegs, Blick über einen stillen Bergsee (Buchungsabschnitt, neben dem Titel „Veränderung beginnt …“, seit 12. Dezember 2026) | `für dich losgehen.jpg`, 1920 × 1280, von Agnes über Benjamin | Pixabay laut Benjamin. Vermutlich Pixabay-Bild 1868559 (woman-dock-lake), die Nummer ist nicht bestätigt. |
 | `agnes-gruss` | Agnes Aichholzer mit Hut am Bergsee (Buchungsabschnitt, links neben dem Formular) | `WhatsApp Image 2026-09-22 at 10.16.54.jpeg` | Von Agnes, Privataufnahme |
 | `natur-mond` | Vollmond über zwei verschneiten Gipfeln im Abendlicht (Initiationen, Band zwischen den Kapiteln) | `mond becher-pfaff.JPG`, Nikon D500, 11811 × 8268 | Von Agnes. Urheber in den Bilddaten nicht genannt, von Agnes zu bestätigen. Siehe Anmerkung unten. |
 | `natur-steinturm`, `-hoch` | Steinturm mit rot-weißem Wegzeichen vor Gipfel und Gletscher (Startseite, Grund des Zitats) | `über mich 4.JPG`, Panasonic DMC-FS45, 9. September 2012 | Von Agnes, Privataufnahme. Farblich angeglichen, siehe unten. |
@@ -141,6 +141,12 @@ und begann mit dem Satz, alle Landschaftsaufnahmen stammten von Unsplash.
 Das stimmt seit heute nicht mehr. Er nennt jetzt die drei verwendeten
 Unsplash-Bilder mit Namen, Pixabay als Quelle der weiteren Landschafts-
 und Naturaufnahmen und die Aufnahmen aus Agnes' eigenem Bestand.
+
+## Ersetzt am 12. Dezember 2026
+
+| Datei | Motiv | Quelle | Ersetzt durch |
+|---|---|---|---|
+| `natur-weg-matterhorn` | Wanderweg auf das Matterhorn zu (bisher Buchungsabschnitt) | Pixabay | `natur-steg-see`, von Agnes gewünscht |
 
 ## Eigene Bilder
 

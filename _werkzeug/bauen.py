@@ -103,7 +103,7 @@ BUCHUNG = dict(
         "Initiationen mit Selbststudium",
     ],
     mail=vorlage.MAIL,
-    bild=("natur-weg-matterhorn", "Ein Wanderweg führt über grüne Hänge auf das Matterhorn zu"),
+    bild=("natur-steg-see", "Eine Frau sitzt am Ende eines Holzstegs und blickt über einen stillen Bergsee"),
     gruss=("agnes-gruss", "Agnes Aichholzer mit Hut an einem Bergsee"),
 )
 
