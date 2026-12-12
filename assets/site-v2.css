@@ -2878,3 +2878,21 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
 .programm__stufentext > p.programm__vers { font-size: clamp(20px, 1.8vw, 24px); line-height: 1.42; margin: 4px 0; }
 .programm__stufentext > p.programm__ruf { font-size: clamp(22px, 2.1vw, 28px); line-height: 1.32; }
 .programm__karten { align-items: stretch; }
+
+/* Unter 1200 Pixeln ersetzt der Knopf „Menü“ die Leiste mit „Session
+   buchen“. Er stand noch im Türkis, jetzt im selben Ocker wie „Session
+   buchen“, ebenso „Schließen“ im geöffneten Menü. */
+.kopf__schalter.pille--gruen,
+.ueberlagerung__schliessen.pille--gruen {
+  background: #c9963a;
+  color: var(--dunkel);
+  box-shadow: 0 1px 2px rgba(46, 50, 49, .10), 0 6px 18px rgba(169, 128, 40, .30);
+}
+
+.kopf__schalter.pille--gruen:hover,
+.ueberlagerung__schliessen.pille--gruen:hover { background: #d4a44c; }
+
+.kopf__schalter.pille--gruen .pille__punkt--a,
+.ueberlagerung__schliessen.pille--gruen .pille__punkt--a { background: var(--dunkel); }
+.kopf__schalter.pille--gruen .pille__punkt--b,
+.ueberlagerung__schliessen.pille--gruen .pille__punkt--b { background: #ffffff; }
