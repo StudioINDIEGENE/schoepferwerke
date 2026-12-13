@@ -66,7 +66,7 @@ def baue_rechtsseiten():
 
 def baue_ueber_mich():
     inhalt = bausteine.inhaltsseite(
-        bausteine.kopfbereich(um.TITEL, um.UNTERZEILE),
+        bausteine.kopfbereich(um.TITEL, um.UNTERZEILE, seitenbild=um.KOPF_SEITENBILD),
         bausteine.leitsatz("Über mich", um.EINSTIEG),
         bausteine.leitsatz(None, um.WER_ICH_BIN, titel="Wer ich bin",
                            titel_klasse="t-h1"),
@@ -86,7 +86,7 @@ BUCHUNG = dict(
     label="Lebe dein Potenzial",
     titel="Veränderung beginnt mit der bewussten Entscheidung für dich loszugehen",
     unterzeile="Nimm Kontakt auf und informiere dich über meine Programme.",
-    einleitung="Ich begleite jene, die entschieden sind",
+    einleitung="Ich begleite jene, die entschieden sind!",
     absaetze=[
         "Menschen, die ihr Leben selbst in die Hand nehmen und bereit sind, Verantwortung für ihr "
         "inneres Erleben zu übernehmen und eine echte, nachhaltige Veränderung anstreben.",
@@ -149,7 +149,8 @@ def baue_angebote():
         bausteine.kopfbereich(re_.ANG_TITEL, re_.ANG_UNTERZEILE, bild=re_.ANG_BILD),
         bausteine.programm_nav([("1:1 Session", "#portal"), ("6 Wochen", "#lichtkoerper"),
                                 ("13 Wochen", "#seelenmacht"),
-                                ("Kennenlerngespräch", "#kennenlernen")]),
+                                ("Kennenlerngespräch", "#kennenlernen"),
+                                ("Initiationen im Selbststudium", "initiationen.html")]),
         bausteine.leitsatz("Angebote", re_.ANG_EINSTIEG),
         *bloecke,
         bausteine.zahlen(st.ZAHLEN_TITEL, st.ZAHLEN_UNTERZEILE, st.ZAHLEN),

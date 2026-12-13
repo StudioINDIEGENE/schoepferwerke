@@ -121,7 +121,7 @@ def bild_tag(name, alt, breite, hoehe, klasse="", laden="lazy", groessen=None,
 # Seitenköpfe
 # ===================================================================
 
-def kopfbereich(titel, unterzeile=None, bild=None):
+def kopfbereich(titel, unterzeile=None, bild=None, seitenbild=None):
     """Seitenkopf, Überschrift im Original 130px.
 
     Mit Bild steht das Foto oben und läuft unten weich ins Papier aus,
@@ -136,6 +136,22 @@ def kopfbereich(titel, unterzeile=None, bild=None):
         </div>
       </div>
       <div class="s2"></div>"""
+    if seitenbild:
+        name, alt_text, gross = seitenbild
+        return f"""    <div class="kopfabstand kopfabstand--klein"></div>
+
+    <header class="bahn seitenkopf seitenkopf--seitenbild">
+      <div class="s7">
+        <div class="block">
+          <h1 class="t-riesig titel auftritt">{titel}</h1>{unten}
+        </div>
+      </div>
+      <div class="s5">
+        <figure class="seitenkopf__bild auftritt">
+          {bild_tag(name, alt_text, 900, 1350, "", "eager", "(max-width: 809px) 92vw, 40vw", True, gross)}
+        </figure>
+      </div>
+    </header>"""
     if bild:
         return f"""    <div class="kopfabstand kopfabstand--klein"></div>
 
@@ -941,7 +957,7 @@ def buchung(label, titel, unterzeile, einleitung, absaetze, wege_titel, wege, ma
 
               <button class="pille pille--gruen t-label formular__knopf" type="submit"><span class="pille__punkt pille__punkt--b"></span>Session anfragen<span class="pille__punkt pille__punkt--a"></span></button>
               <p class="t-klein formular__meldung" data-buchung-meldung role="status"></p>
-              <p class="t-klein formular__fussnote">Lieber erst schreiben? <a href="mailto:{mail}">Schicke mir eine E-Mail</a></p>
+              <p class="t-klein formular__fussnote">Lieber erst schreiben? <a class="formular__mail" href="mailto:{mail}">Schicke mir eine E-Mail</a></p>
             </form>
           </div>
         </div>

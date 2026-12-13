@@ -10,6 +10,10 @@ Einträge. Zwei davon waren zu einem Block verschmolzen und sind getrennt.
 
 TITEL = "Ich arbeite für die <em>Seele</em>"
 UNTERZEILE = "Erfahre, wer ich bin, wofür ich stehe — und wie ich arbeite."
+# Von Agnes am 13. Dezember 2026 für diesen Kopf gewählt. Aufnahme von
+# Walter Brunner, seine Signatur bleibt im Bild.
+KOPF_SEITENBILD = ("natur-kuhschelle",
+                   "Knospe einer Kuhschelle im Gegenlicht, Aufnahme von Walter Brunner", 1200)
 BESCHREIBUNG = ("Agnes Aichholzer wirkt als Seherin und Mentorin für Selbstermächtigung und "
                 "Seelenintegration. Über 25 Jahre Erfahrung in der unsichtbaren Welt.")
 

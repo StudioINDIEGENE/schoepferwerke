@@ -286,6 +286,7 @@ IMPRESSUM = [
   ("p", "Lizenztext: <a href=\"https://pixabay.com/de/service/license-summary/\" "
         "rel=\"noopener noreferrer\" target=\"_blank\">pixabay.com/de/service/license-summary</a>"),
   ("p", "Der Wasserfall im Bergwald (Initiationen) ist eine Aufnahme von Thomas Mittermeier."),
+  ("p", "Die Knospe der Kuhschelle (Über mich) ist eine Aufnahme von Walter Brunner."),
   ("lead", "Private Aufnahmen:", "Die Porträts von Agnes Aichholzer und die Aufnahmen aus ihrem "
                                  "eigenen Bestand dürfen nicht ohne schriftliche Zustimmung "
                                  "verwendet werden."),

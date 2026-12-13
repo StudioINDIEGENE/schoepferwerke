@@ -157,6 +157,12 @@ Repository, liegen lokal).
 | `ini-urkraft`, `@1024`, `-karte` | Steinmann auf rotem Fels vor verschneiter Kette (Initiation 03) | `die Rückkehr der solaren Urkraft.jpg`, 1920 × 1280 | Pixabay-Format, laut Benjamin Pixabay |
 | `natur-kennenlernen`, `@1800` | Bergsee mit Weidenröschen (Kennenlerngespräch, „das freundlichere Bild“) | `Kennenlerngespräch.jpg`, 8160 × 6120 | Von Agnes, Herkunft nicht genannt |
 
+## Von Agnes geliefert am 13. Dezember 2026
+
+| Datei (assets/img/web/) | Motiv, Platz | Ausgangsdatei | Herkunft |
+|---|---|---|---|
+| `natur-kuhschelle`, `@1200` | Knospe einer Kuhschelle im Gegenlicht (Über mich, Kopf neben „Ich arbeite für die Seele“). Ganzes Bild, nicht beschnitten, die Signatur bleibt sichtbar. | `MAIL 5 - bl0.jpg`, 1800 × 2700, Kopie in `Bilder Ideen Angebote/Bilder/12-13/` | Von Agnes. Aufnahme von Walter Brunner (Signatur im Bild), im Impressum genannt. Seine Erlaubnis zur Nutzung auf der Webseite ist von Agnes zu bestätigen. Dasselbe Foto stand am 30. September kurz auf der Seite (siehe unten). |
+
 ## Ersetzt am 12. Dezember 2026
 
 | Datei | Motiv | Quelle | Ersetzt durch |

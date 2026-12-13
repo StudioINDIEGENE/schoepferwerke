@@ -396,6 +396,18 @@ seinem Weg …“) stehen hervorgehoben. Die Bindestriche mit Leerzeichen
 -“) sind als Gedankenstriche gesetzt. Offen: „Den Mensch auf seinem Weg
 …“, grammatisch wäre „Den Menschen“. Belassen.
 
+## 13. Dezember 2026, Sprachnachrichten von Agnes
+
+Quelle: zehn Sprachnachrichten auf Telegram, 13. Dezember 12:00 bis 12:12.
+
+- Angebotsseite und Buchungsabschnitt: „Ich begleite jene, die
+  entschieden sind!“ (vorher ohne Ausrufezeichen).
+- Angebotsseite, Sprungleiste unter „Der Weg in deine Schöpferkraft“:
+  neuer Eintrag „Initiationen im Selbststudium“, er führt zur Seite
+  Initiationen.
+- Formular: „Schicke mir eine E-Mail“ bricht nicht mehr mitten im Wort
+  um. Am Wortlaut ändert sich nichts.
+
 ## Noch nicht angetastet
 
 - „Direktbuchung möglich“ in der ersten Preiskarte und im Fragenkatalog

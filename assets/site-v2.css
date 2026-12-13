@@ -2896,3 +2896,88 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
 .ueberlagerung__schliessen.pille--gruen .pille__punkt--a { background: var(--dunkel); }
 .kopf__schalter.pille--gruen .pille__punkt--b,
 .ueberlagerung__schliessen.pille--gruen .pille__punkt--b { background: #ffffff; }
+
+/* ===================================== Feinschliff, 13. Dezember 2026
+   Agnes' Sprachnachrichten vom 13. Dezember. */
+
+/* Der verborgene Zierpunkt eines Knopfs wartet links außerhalb, bis man
+   darüberfährt. Am Telefon stand er als weißer Punkt neben der
+   Wortmarke. Der Knopf schneidet ihn jetzt ab. */
+.pille { overflow: hidden; }
+
+/* Das Zeichen: der Punkt deutlich kleiner im Kreis, im Verhältnis der
+   Karte, die Agnes geschickt hat. */
+.logo__punkt { width: 4px; height: 4px; }
+
+/* Telefon und Tablet: Am Computer gefällt der Kopf, am Telefon wirkte er
+   schwer und gedrängt. Wortmarke feiner und kleiner, Kreis zarter,
+   Menü-Knopf schlanker, dazwischen Luft. Der Knopf bleibt ocker. */
+@media (max-width: 1199px) {
+  .wortmarke__name { font-weight: 600; font-size: 23px; letter-spacing: .05em; }
+  .wortmarke__zusatz { font-weight: 400; font-size: 11px; letter-spacing: .06em; }
+  .logo { width: 34px; height: 34px; }
+  .logo__ring,
+  .kopf--fest .logo__ring,
+  .kopf--hell .logo__ring { width: 26px; height: 26px; border-width: 1.5px; }
+  .logo__punkt { width: 3.5px; height: 3.5px; }
+  .kopf .kopf__schalter { height: 36px; padding: 1px 34px 0 16px; font-size: 11px; }
+  .kopf .kopf__schalter .pille__punkt--a { right: 14px; }
+}
+
+@media (max-width: 809px) {
+  .wortmarke__name { font-size: 21px; }
+  .wortmarke__zusatz { font-size: 10.5px; }
+}
+
+@media (max-width: 359px) {
+  .wortmarke__name { font-size: 19px; }
+  .wortmarke__zusatz { font-size: 10px; }
+  .kopf .kopf__schalter { padding: 1px 30px 0 14px; }
+}
+
+/* „Schicke mir eine E-Mail“ bricht nicht mehr mitten im Wort um, sondern
+   steht als Ganzes in der unteren Zeile. */
+.formular__mail { white-space: nowrap; }
+
+/* Über mich: Kopf mit der Kuhschelle rechts neben dem Titel */
+.seitenkopf--seitenbild { align-items: center; gap: clamp(32px, 5vw, 80px); }
+.seitenkopf--seitenbild > .s7 { flex: 7 1 0; min-width: 0; }
+.seitenkopf--seitenbild > .s5 { flex: 5 1 0; min-width: 0; }
+
+.seitenkopf__bild {
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(46, 50, 49, .06), 0 18px 48px rgba(46, 50, 49, .12);
+}
+
+.seitenkopf__bild img { display: block; width: 100%; height: auto; }
+
+@media (max-width: 809px) {
+  .seitenkopf--seitenbild { gap: 28px; }
+  .seitenkopf--seitenbild > .s7,
+  .seitenkopf--seitenbild > .s5 { flex: 0 0 auto; width: 100%; }
+  .seitenkopf__bild { max-width: 420px; }
+}
+
+/* Am Telefon bleibt die Tippfläche des Menü-Knopfs 46 Pixel hoch, die
+   sichtbare Pille ist schlanker. Sie wird innen gezeichnet. */
+@media (max-width: 809px) {
+  .kopf .kopf__schalter.pille--gruen {
+    isolation: isolate;
+    background: transparent;
+    box-shadow: none;
+  }
+  .kopf .kopf__schalter.pille--gruen::before {
+    content: "";
+    position: absolute;
+    inset: 6px 0;
+    z-index: -1;
+    border-radius: 999px;
+    background: #c9963a;
+    box-shadow: 0 1px 2px rgba(46, 50, 49, .10), 0 4px 12px rgba(169, 128, 40, .26);
+    transition: background-color .3s ease;
+  }
+  .kopf .kopf__schalter.pille--gruen:hover { background: transparent; }
+  .kopf .kopf__schalter.pille--gruen:hover::before { background: #d4a44c; }
+}
