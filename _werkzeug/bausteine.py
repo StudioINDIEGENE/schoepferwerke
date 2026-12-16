@@ -148,7 +148,7 @@ def kopfbereich(titel, unterzeile=None, bild=None, seitenbild=None):
       </div>
       <div class="s5">
         <figure class="seitenkopf__bild auftritt">
-          {bild_tag(name, alt_text, 900, 1350, "", "eager", "(max-width: 809px) 92vw, 40vw", True, gross)}
+          {bild_tag(name, alt_text, 900, 1275, "", "eager", "(max-width: 809px) 92vw, 40vw", True, gross)}
         </figure>
       </div>
     </header>"""

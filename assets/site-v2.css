@@ -2981,3 +2981,19 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
   .kopf .kopf__schalter.pille--gruen:hover { background: transparent; }
   .kopf .kopf__schalter.pille--gruen:hover::before { background: #d4a44c; }
 }
+
+/* ===================================== Feinschliff, 16. Dezember 2026 */
+
+/* Initiationen am Telefon: Das nahe Wasser und Agnes am Steinmann standen
+   direkt untereinander. Jetzt folgt der Text der Meisterwege vor Agnes'
+   Bild: Bild, Text, Bild. Am Computer bleibt die Reihenfolge. */
+@media (max-width: 809px) {
+  .raeume__wege--quer > .s6:first-child { order: 2; }
+}
+
+/* Das Stegbild neben „Veränderung beginnt …“: Am Computer und Tablet
+   näher heran, damit die Frau auf dem Steg größer steht. Am Telefon
+   bleibt der weite Ausschnitt. */
+@media (min-width: 810px) {
+  .buchung__weg img { transform: scale(1.4); transform-origin: 50% 62%; }
+}

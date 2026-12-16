@@ -161,7 +161,7 @@ Repository, liegen lokal).
 
 | Datei (assets/img/web/) | Motiv, Platz | Ausgangsdatei | Herkunft |
 |---|---|---|---|
-| `natur-kuhschelle`, `@1200` | Knospe einer Kuhschelle im Gegenlicht (Über mich, Kopf neben „Ich arbeite für die Seele“). Ganzes Bild, nicht beschnitten, die Signatur bleibt sichtbar. | `MAIL 5 - bl0.jpg`, 1800 × 2700, Kopie in `Bilder Ideen Angebote/Bilder/12-13/` | Von Agnes. Aufnahme von Walter Brunner (Signatur im Bild), im Impressum genannt. Seine Erlaubnis zur Nutzung auf der Webseite ist von Agnes zu bestätigen. Dasselbe Foto stand am 30. September kurz auf der Seite (siehe unten). |
+| `natur-kuhschelle`, `@1200` | Knospe einer Kuhschelle im Gegenlicht (Über mich, Kopf neben „Ich arbeite für die Seele“). Seit 16. Dezember unten um 150 Pixel unscharfes Gras gekürzt, damit die Signatur nicht im Bild steht, auf Agnes' Wunsch. | `MAIL 5 - bl0.jpg`, 1800 × 2700, Kopie in `Bilder Ideen Angebote/Bilder/12-13/` | Von Agnes. Aufnahme von Walter Brunner (Signatur im Bild), im Impressum genannt. Laut Agnes (15. Dezember) ist er mit der Nutzung und der Nennung im Impressum einverstanden. Dasselbe Foto stand am 30. September kurz auf der Seite (siehe unten). |
 
 ## Ersetzt am 12. Dezember 2026
 
