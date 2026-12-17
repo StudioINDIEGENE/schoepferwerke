@@ -2992,8 +2992,19 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
 }
 
 /* Das Stegbild neben „Veränderung beginnt …“: Am Computer und Tablet
-   näher heran, damit die Frau auf dem Steg größer steht. Am Telefon
-   bleibt der weite Ausschnitt. */
+   stand es klein im Hochformat, Steg und Landschaft waren beschnitten.
+   Jetzt steht das ganze Bild im Querformat und deutlich größer, so wie
+   am Telefon (Agnes, 15. und 17. Dezember). */
 @media (min-width: 810px) {
-  .buchung__weg img { transform: scale(1.4); transform-origin: 50% 62%; }
+  .buchung__weg { max-width: 620px; }
+  .buchung__weg img { aspect-ratio: 3 / 2; object-position: 50% 50%; }
+}
+@media (min-width: 1200px) {
+  .buchung__kopf:has(.buchung__bildspalte) { align-items: center; gap: 40px; }
+  .buchung__kopf:has(.buchung__bildspalte) .s8 { flex: 0 0 50%; width: 50%; }
+  .buchung__kopf .buchung__bildspalte { flex: 1 1 auto; width: auto; }
+}
+@media (min-width: 810px) and (max-width: 1199px) {
+  .buchung__kopf:has(.buchung__bildspalte) { align-items: center; }
+  .buchung__kopf .buchung__bildspalte { flex: 0 0 46%; width: 46%; }
 }
