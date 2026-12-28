@@ -36,7 +36,7 @@ QUELLE_ABSCHLUSS = "Informiere dich über unsere Angebote und Programme:"
 
 QUELLE_SCHLUSS = [
  "Schöpferwerke sind ein Portal der Seelenentfaltung. Sie öffnen einen Raum der Rückerinnerung, "
- "der bewussten Verbindung zu deinem Ursprung, der Heilung, Entwicklung und Transformation.",
+ "der bewussten Verbindung zu deinem Ursprung, der inneren Klärung, Entwicklung und Transformation.",
  "Nicht im Außen – sondern im tiefsten Kern deines inneren Wesens, dort wo Schöpfer und Schöpfung "
  "eins sind.",
 ]
@@ -129,7 +129,6 @@ PREISE = [
  ("Einmalige 1:1 Session", "2,5 Stunden, online via Zoom oder in Präsenz", "450 €",
   ["Tiefe Einzelbegleitung",
    "Individuell auf dein Thema abgestimmt",
-   "Direktbuchung möglich",
    "Online oder in Präsenz"],
   "Einmalige tiefe Rückverbindung mit deiner Seelenessenz.", "weiss"),
  ("6 Wochen intensive Begleitung", "Kontinuierliche Begleitung über sechs Wochen", "2.500 €",

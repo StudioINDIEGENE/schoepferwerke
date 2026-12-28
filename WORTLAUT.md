@@ -416,8 +416,38 @@ Quelle: Benjamin, „Keine Umsatzsteuer fällt an“.
   gesetzlicher Umsatzsteuer“ ist ersetzt durch den Satz aus dem Impressum:
   „Es wird keine Mehrwertsteuer ausgewiesen (IVA nicht anwendbar).“
 
+## 28. Dezember 2026, rechtliche Durchsicht
+
+Quelle: Benjamin, „ja“ zu vier vorgelegten Punkten.
+
+- Fußzeile aller Seiten: „Partita IVA: IT03354160214“, bisher nur im Impressum.
+- Preiskarte 1:1 Session: „Direktbuchung möglich“ gestrichen, es gibt nur
+  eine Anfrage.
+- Anfrageformular und Newsletter: je ein kurzer Hinweis mit Link zum
+  Datenschutz.
+- Datenschutz: Cookies (es werden keine gesetzt), Hosting bei Netlify,
+  Weiterleitung an Gmail, Newsletter, Widerspruchsrecht und zuständige
+  Behörde berichtigt oder ergänzt. Stand auf den 28. Dezember 2026 gesetzt.
+- AGB: Stand auf den 28. Dezember 2026 gesetzt.
+
+Quelle: Benjamin, „setze alles um damit wir rechtlich in Ordnung sind“.
+
+- Neue Seite „Vertrag widerrufen“ mit Formular, amtlicher
+  Widerrufsbelehrung und Musterformular, verlinkt in jeder Fußzeile.
+- AGB: neuer Punkt Widerrufsrecht. Anfrageformular ist unverbindlich.
+  Beendet Agnes die Begleitung, wird nicht Erbrachtes zurückgezahlt
+  (vorher keine Rückzahlung). Haftung für Leben, Körper, Gesundheit,
+  Vorsatz und grobe Fahrlässigkeit bleibt. Gericht am Wohnsitz der
+  Verbraucher. Zahlungspflicht bei Abbruch nur, soweit gesetzlich zulässig.
+- Impressum: Haftungsausschluss entsprechend eingeschränkt.
+- „tiefe Heilung“ heißt auf Angebote und im Buchungsabschnitt „tiefe innere
+  Klärung“, „der Heilung“ auf der Startseite „der inneren Klärung“ (Agnes'
+  eigenes Wort aus den AGB). „Chakra-Diagnostik“ auf Über mich heißt
+  „Chakra-Analyse“. Kundenstimmen und die Seite Schöpferwerke unverändert.
+
+Offen: Angabe zur Echtheit der Kundenstimmen, REA-Nummer, Gesetz 4/2013,
+fachliche Prüfung der AGB.
+
 ## Noch nicht angetastet
 
-- „Direktbuchung möglich“ in der ersten Preiskarte und im Fragenkatalog
-  hat keine technische Deckung. Streichen oder anbinden, nicht
-  umschreiben.
+Zurzeit nichts offen.

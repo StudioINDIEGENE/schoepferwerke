@@ -57,6 +57,10 @@ def baue_rechtsseiten():
         ("impressum.html", "Impressum", "Impressum",
          "Anbieterkennzeichnung von Agnes Aichholzer, Schöpferwerke, Wiesen in Südtirol.",
          recht.IMP_DATUM, recht.IMP_INTRO, recht.IMPRESSUM, recht.IMP_KURZ),
+
+        ("widerruf.html", "Vertrag widerrufen", "Widerruf",
+         "Widerrufsbelehrung und Formular, um einen Vertrag mit Agnes Aichholzer zu widerrufen.",
+         recht.WID_DATUM, recht.WID_INTRO, recht.WIDERRUF, recht.WID_KURZ),
     ]
 
     for datei, kurztitel, h1, beschreibung, datum, intro, abschnitte, kurz in seiten:
@@ -90,7 +94,7 @@ BUCHUNG = dict(
     absaetze=[
         "Menschen, die ihr Leben selbst in die Hand nehmen und bereit sind, Verantwortung für ihr "
         "inneres Erleben zu übernehmen und eine echte, nachhaltige Veränderung anstreben.",
-        "Dieser Weg ist eine Meisterklasse, ein klar geführter Raum für tiefe Heilung und "
+        "Dieser Weg ist eine Meisterklasse, ein klar geführter Raum für tiefe innere Klärung und "
         "dauerhafte Transformation. Durch Selbstverantwortung und präzise, professionelle Führung "
         "entwickelst du deine eigene Selbstermächtigung.",
         "Es entsteht kein kurzfristiger Effekt, sondern ein neues inneres Fundament, ein "

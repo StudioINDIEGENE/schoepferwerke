@@ -3008,3 +3008,25 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
   .buchung__kopf:has(.buchung__bildspalte) { align-items: center; }
   .buchung__kopf .buchung__bildspalte { flex: 0 0 46%; width: 46%; }
 }
+
+/* Hinweise zum Datenschutz an beiden Formularen (28. Dezember 2026) */
+.buchung .formular__hinweis,
+.newsletter__hinweis { color: rgba(255, 255, 255, .94); }
+.newsletter__hinweis { margin-top: 16px; max-width: 420px; }
+.formular__hinweis a,
+.newsletter__hinweis a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Vertrag widerrufen: Formular auf hellem Grund */
+.widerruf { display: flex; flex-direction: column; gap: 20px; max-width: 560px; margin-top: 8px; }
+.widerruf__feld { display: flex; flex-direction: column; gap: 8px; }
+.widerruf__feld label { font-weight: 600; font-size: 15px; line-height: 1.4; }
+.widerruf__feld input,
+.widerruf__feld textarea {
+  width: 100%; padding: 12px 14px; border: 0; border-radius: 12px; background: #fff;
+  outline: 1px solid rgba(40, 60, 55, .45); color: inherit; font: inherit; font-size: 16px; resize: vertical;
+}
+.widerruf__feld input:focus,
+.widerruf__feld textarea:focus { outline: 2px solid #3f6f68; }
+.widerruf__knopf { align-self: flex-start; }
+.widerruf__meldung:empty { display: none; }
+.widerruf a { text-decoration: underline; text-underline-offset: 3px; }

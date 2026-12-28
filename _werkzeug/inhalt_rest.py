@@ -26,7 +26,7 @@ ANG_EINSTIEG = [
  "Selbstverantwortung und innere Ganzheit.",
  "Alle Programme werden individuell auf dich abgestimmt.",
  "Wenn du nachhaltige Veränderung anstrebst, bereit bist nach innen zu schauen und deine Wahrheit "
- "zu leben, dann findest du hier tiefe Heilung und dauerhafte Transformation.",
+ "zu leben, dann findest du hier tiefe innere Klärung und dauerhafte Transformation.",
 ]
 
 ANG_BLOECKE = [

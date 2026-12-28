@@ -101,7 +101,7 @@ KOENNEN = [
   "Tiefgehende Arbeit auf Zellebene zur Lösung gespeicherter Erfahrungen, Traumaprintings und "
   "unbewusster Muster. Reorganisation des Zellgedächtnisses in Richtung ursprünglicher Ordnung und "
   "Selbstregulation."),
- ("Chakra-Diagnostik und Systemharmonisierung",
+ ("Chakra-Analyse und Systemharmonisierung",
   "Differenzierte Analyse und Ausbalancierung des Chakrensystems zur Wiederherstellung eines "
   "stabilen Energieflusses und innerer Kohärenz."),
  ("Schamanische Energiemedizin und Seelenintegration",

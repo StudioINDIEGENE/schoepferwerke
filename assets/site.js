@@ -278,6 +278,37 @@
     });
   }
 
+  /* ---------------------------------------------------------- Widerruf */
+
+  var wForm = document.querySelector("[data-widerruf]");
+  var wMeldung = document.querySelector("[data-widerruf-meldung]");
+
+  if (wForm) {
+    wForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var knopf = wForm.querySelector("button[type=submit]");
+      if (knopf) knopf.disabled = true;
+      wMeldung.textContent = "Einen Moment, dein Widerruf wird übermittelt.";
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(wForm)).toString()
+      }).then(function (antwort) {
+        if (!antwort.ok) throw new Error("Antwort " + antwort.status);
+        wForm.reset();
+        wMeldung.textContent = "Dein Widerruf ist am " +
+          new Date().toLocaleString("de-DE", { dateStyle: "long", timeStyle: "short" }) +
+          " Uhr eingegangen. Du erhältst dazu eine Bestätigung per E-Mail.";
+      }).catch(function () {
+        wMeldung.textContent =
+          "Das hat gerade nicht geklappt. Bitte sende deinen Widerruf per E-Mail an " +
+          "schoepferwerke@gmail.com, das gilt genauso.";
+      }).then(function () {
+        if (knopf) knopf.disabled = false;
+      });
+    });
+  }
+
   /* ------------------------------------------------------------- Druck
      Beim Drucken werden alle Fragen geöffnet, damit die Antworten
      mit auf dem Papier stehen. Danach wird der Zustand wiederhergestellt. */

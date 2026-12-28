@@ -33,6 +33,8 @@ def block_html(art, *daten):
     if art == "adr":
         zeilen = "<br>".join(daten[0])
         return f'<p class="anschrift auftritt">{zeilen}</p>'
+    if art == "html":
+        return daten[0]
     raise ValueError(f"Unbekannter Baustein: {art}")
 
 
@@ -956,6 +958,7 @@ def buchung(label, titel, unterzeile, einleitung, absaetze, wege_titel, wege, ma
               </label>
 
               <button class="pille pille--gruen t-label formular__knopf" type="submit"><span class="pille__punkt pille__punkt--b"></span>Session anfragen<span class="pille__punkt pille__punkt--a"></span></button>
+              <p class="t-klein formular__hinweis">Deine Anfrage ist unverbindlich. Ich verwende deine Angaben, um dir zu antworten. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
               <p class="t-klein formular__meldung" data-buchung-meldung role="status"></p>
               <p class="t-klein formular__fussnote">Lieber erst schreiben? <a class="formular__mail" href="mailto:{mail}">Schicke mir eine E-Mail</a></p>
             </form>

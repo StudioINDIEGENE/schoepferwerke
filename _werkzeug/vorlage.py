@@ -387,6 +387,7 @@ def fuss(aktiv):
             </label>
             {pille('Eintragen', None, 'weiss', 'newsletter__knopf').replace('type="button"', 'type="submit"')}
           </form>
+          <p class="t-klein newsletter__hinweis">Du kannst dich jederzeit wieder abmelden. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
           <p class="t-klein newsletter__dank" data-newsletter-meldung role="status"></p>
         </div>
       </div>
@@ -407,6 +408,7 @@ def fuss(aktiv):
               {link('Datenschutz', 'datenschutz.html')}
               {link('Impressum', 'impressum.html')}
               {link('AGB', 'agb.html')}
+              {link('Vertrag widerrufen', 'widerruf.html')}
             </nav>
           </div>
         </div>
@@ -425,7 +427,7 @@ def fuss(aktiv):
       <div class="s4">
         <div class="block abspann">
           <div class="abspann__vorlage"></div>
-          <p class="t-klein abspann__recht auftritt">&copy; 2026 Schöpferwerke der Agnes Aichholzer. Alle Rechte vorbehalten.</p>
+          <p class="t-klein abspann__recht auftritt">&copy; 2026 Schöpferwerke der Agnes Aichholzer. Alle Rechte vorbehalten.<br>Partita IVA: IT03354160214</p>
         </div>
       </div>
     </div>
