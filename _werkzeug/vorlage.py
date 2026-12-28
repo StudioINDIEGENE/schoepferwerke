@@ -21,12 +21,10 @@ SEITEN = [
 ]
 
 MARKE = "Schöpferwerke der Agnes Aichholzer"
-# Die echte Adresse der Seite. Solange die Domain schoepferwerke.com
-# noch bei All-Inkl auf eine leere Platzhalterseite zeigt, ist die
-# Netlify-Adresse die richtige Angabe: Sie steht in der Kanonik, in der
-# Teilvorschau und beim Vorschaubild. Beim Umzug genügt es, hier
-# "https://schoepferwerke.com" einzutragen und neu zu bauen.
-BASIS = "https://schoepferwerke.netlify.app"
+# Die echte Adresse der Seite. Seit dem 28. Dezember 2026 zeigt
+# schoepferwerke.com auf Netlify. Die Adresse steht in der Kanonik,
+# in der Teilvorschau und beim Vorschaubild.
+BASIS = "https://schoepferwerke.com"
 MEDIEN_BASIS = BASIS
 
 # Die Adresse, unter der Agnes im Impressum erreichbar genannt wird.
