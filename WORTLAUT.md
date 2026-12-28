@@ -452,8 +452,16 @@ Quelle: Benjamin, „ja Kundenstimmen sind echt. Betrag bleibt fällig.“
 - AGB: Die Zahlungspflicht bei Abbruch nach der Widerrufsfrist bleibt, wie
   sie steht, mit dem Zusatz „soweit gesetzlich zulässig“.
 
-Offen: Zustimmung zur Nennung der vollen Namen bei den Kundenstimmen,
-REA-Nummer, Gesetz 4/2013, fachliche Prüfung der AGB.
+Quelle: Benjamin, „Volle namen passen. Keine REA Nummer. sie ist
+freiberuflerin“.
+
+- Kundenstimmen: Die vollen Namen bleiben.
+- Impressum: „Einzelunternehmerin“ heißt jetzt „Freiberuflerin“. Keine
+  REA-Nummer.
+- Impressum und AGB: Hinweis auf das Gesetz Nr. 4 vom 14. Januar 2013
+  (nicht in Kammern organisierte Berufe) ergänzt.
+
+Offen: fachliche Prüfung der AGB.
 
 ## Noch nicht angetastet
 

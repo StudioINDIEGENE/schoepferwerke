@@ -29,6 +29,8 @@ AGB = [
         "Begleitungen. Sie dienen der persönlichen Entwicklung, inneren Klärung und Aktivierung "
         "eigener Ressourcen. Die Angebote stellen keine medizinische, psychotherapeutische oder "
         "heilkundliche Behandlung dar und ersetzen keine solche."),
+  ("p", "Agnes Aichholzer übt ihre Tätigkeit freiberuflich gemäß Gesetz Nr. 4 vom "
+        "14. Januar 2013 aus (nicht in Kammern organisierte Berufe)."),
  ]),
  ("Vertragsschluss", [
   ("p", "Das Absenden des Anfrageformulars auf dieser Website ist unverbindlich und noch keine "
@@ -287,7 +289,7 @@ IMP_INTRO = None
 
 IMPRESSUM = [
  ("Diensteanbieter und Verantwortliche", [
-  ("adr", ["Agnes Aichholzer", "Einzelunternehmerin",
+  ("adr", ["Agnes Aichholzer", "Freiberuflerin",
            "Schöpferwerke – Mentoring für Selbstermächtigung &amp; Seelenintegration"]),
   ("adr", ["Am Moosfeld 6", "39049 Wiesen / Pfitsch", "Südtirol, Italien"]),
  ]),
@@ -299,6 +301,8 @@ IMPRESSUM = [
   ("lead", "Partita IVA:", "IT03354160214"),
   ("p", "Tätigkeit im Rahmen des Regime Forfettario gemäß Art. 1, commi 54–89, "
         "Legge n. 190/2014."),
+  ("p", "Freiberufliche Tätigkeit gemäß Gesetz Nr. 4 vom 14. Januar 2013 (nicht in Kammern "
+        "organisierte Berufe)."),
   ("p", "Es wird keine Mehrwertsteuer ausgewiesen (IVA nicht anwendbar)."),
  ]),
  ("Verantwortlich für den Inhalt", [
