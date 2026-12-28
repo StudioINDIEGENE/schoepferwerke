@@ -35,8 +35,8 @@ AGB = [
         "ein Buchungssystem erfolgt und bestätigt wird."),
  ]),
  ("Preise und Zahlungsbedingungen", [
-  ("p", "Alle Preise werden vor der Buchung klar kommuniziert und verstehen sich [inkl./zzgl.] "
-        "gesetzlicher Umsatzsteuer. Die Zahlung erfolgt grundsätzlich im Voraus."),
+  ("p", "Alle Preise werden vor der Buchung klar kommuniziert. Es wird keine Mehrwertsteuer "
+        "ausgewiesen (IVA nicht anwendbar). Die Zahlung erfolgt grundsätzlich im Voraus."),
   ("lead", "Ratenzahlungen:", "Sofern eine Ratenzahlung vereinbart wurde, verpflichtet sich die "
         "Kundin zur vollständigen Begleichung des Gesamtbetrages. Offene Raten bleiben auch dann "
         "zahlungspflichtig, wenn die Begleitung vorzeitig abgebrochen wird. Bei Zahlungsverzug "

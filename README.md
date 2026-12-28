@@ -208,8 +208,8 @@ entfernen.
    Umlaut, alle übrigen Seiten dieses Projekts nutzen
    `info@schoepferwerke.com`. Hier steht die Fassung ohne Umlaut. Bitte
    prüfen, welches Postfach wirklich existiert.
-4. **Der Platzhalter in Punkt 4 der AGB.** „[inkl./zzgl.] gesetzlicher Umsatzsteuer"
-   muss juristisch entschieden werden.
+4. **Umsatzsteuer in Punkt 4 der AGB.** Erledigt am 28. Dezember 2026: Es wird
+   keine Mehrwertsteuer ausgewiesen, gleichlautend mit dem Impressum.
 5. **Der Kontrast der Fußzeile.** Weiß auf Salbeigrün erreicht 2,3:1. Das ist
    eine Markenentscheidung: entweder ein tieferes Grün für die Fußzeile oder
    dunkle Schrift darauf.

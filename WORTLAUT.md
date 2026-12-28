@@ -408,10 +408,16 @@ Quelle: zehn Sprachnachrichten auf Telegram, 13. Dezember 12:00 bis 12:12.
 - Formular: „Schicke mir eine E-Mail“ bricht nicht mehr mitten im Wort
   um. Am Wortlaut ändert sich nichts.
 
+## 28. Dezember 2026, Umsatzsteuer in den AGB
+
+Quelle: Benjamin, „Keine Umsatzsteuer fällt an“.
+
+- AGB, Punkt 4: Der Platzhalter „verstehen sich [inkl./zzgl.]
+  gesetzlicher Umsatzsteuer“ ist ersetzt durch den Satz aus dem Impressum:
+  „Es wird keine Mehrwertsteuer ausgewiesen (IVA nicht anwendbar).“
+
 ## Noch nicht angetastet
 
 - „Direktbuchung möglich“ in der ersten Preiskarte und im Fragenkatalog
   hat keine technische Deckung. Streichen oder anbinden, nicht
   umschreiben.
-- Der Platzhalter `[inkl./zzgl.]` in Punkt 4 der Geschäftsbedingungen
-  widerspricht dem Impressum, das die Frage bereits beantwortet.
