@@ -192,6 +192,9 @@ ZAHLEN = [
 STIMMEN_LABEL = "Erfahrungsberichte"
 STIMMEN_TITEL = "Stimmen von Menschen, die sich selbst wieder begegnet sind"
 
+# Pflichtangabe zur Echtheit (Codice del consumo, Art. 22 Abs. 5-bis)
+STIMMEN_HINWEIS = "Alle Stimmen stammen von Menschen, die ich persönlich begleitet habe."
+
 STIMMEN = [
  ("Schon lange habe ich das Gefühl, dass ich mich nicht mehr verstecken will. Ich arbeite schon "
   "seit 50 Jahren an meiner Heilung und habe viel ausprobiert. Durch die Begleitung durfte ich "

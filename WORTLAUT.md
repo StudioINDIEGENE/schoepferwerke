@@ -445,8 +445,15 @@ Quelle: Benjamin, „setze alles um damit wir rechtlich in Ordnung sind“.
   eigenes Wort aus den AGB). „Chakra-Diagnostik“ auf Über mich heißt
   „Chakra-Analyse“. Kundenstimmen und die Seite Schöpferwerke unverändert.
 
-Offen: Angabe zur Echtheit der Kundenstimmen, REA-Nummer, Gesetz 4/2013,
-fachliche Prüfung der AGB.
+Quelle: Benjamin, „ja Kundenstimmen sind echt. Betrag bleibt fällig.“
+
+- Unter den Kundenstimmen steht neu: „Alle Stimmen stammen von Menschen,
+  die ich persönlich begleitet habe.“
+- AGB: Die Zahlungspflicht bei Abbruch nach der Widerrufsfrist bleibt, wie
+  sie steht, mit dem Zusatz „soweit gesetzlich zulässig“.
+
+Offen: Zustimmung zur Nennung der vollen Namen bei den Kundenstimmen,
+REA-Nummer, Gesetz 4/2013, fachliche Prüfung der AGB.
 
 ## Noch nicht angetastet
 

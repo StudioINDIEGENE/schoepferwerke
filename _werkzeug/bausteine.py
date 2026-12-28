@@ -595,7 +595,7 @@ def zahlen(titel, unterzeile, eintraege):
     </section>"""
 
 
-def stimmen(label, titel, eintraege):
+def stimmen(label, titel, eintraege, hinweis):
     liste = "\n          ".join(
         f'<figure class="stimme auftritt">'
         f'<p class="stimme__zeichen" aria-hidden="true">&ldquo;</p>'
@@ -618,6 +618,9 @@ def stimmen(label, titel, eintraege):
         <div class="stimmen__gitter">
           {liste}
         </div>
+      </div>
+      <div class="bahn">
+        <p class="t-klein stimmen__hinweis auftritt">{hinweis}</p>
       </div>
     </section>"""
 

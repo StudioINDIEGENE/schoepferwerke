@@ -3030,3 +3030,6 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
 .widerruf__knopf { align-self: flex-start; }
 .widerruf__meldung:empty { display: none; }
 .widerruf a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Angabe zur Echtheit unter den Kundenstimmen */
+.stimmen__hinweis { margin-top: 24px; padding: 0 var(--block-pad); color: var(--grau-dunkel); }
