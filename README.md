@@ -268,6 +268,13 @@ python3 -m http.server 4321
 - **Barrierearm:** semantisches HTML, `prefers-reduced-motion` respektiert,
   Alt-Texte, sichtbare Fokuszustände.
 
+## Bestätigung per E-Mail
+
+`netlify/functions/bestaetigung.mjs` schickt nach jedem Eintrag (Session,
+Newsletter, Widerruf) eine Bestätigung über Brevo. Aktiv wird sie erst,
+wenn in Netlify `BREVO_API_KEY` und `BREVO_ABSENDER` stehen und die Seite
+danach neu veröffentlicht ist. Vorher Brevo in den Datenschutz aufnehmen.
+
 ## Formulare (Buchung + Newsletter)
 
 Beide Formulare sind für **Netlify Forms** vorbereitet (`data-netlify="true"`).

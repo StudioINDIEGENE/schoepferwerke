@@ -3033,3 +3033,18 @@ body:has(.inhalt > .faq:last-child) .kurve--spaet { background: transparent; }
 
 /* Angabe zur Echtheit unter den Kundenstimmen */
 .stimmen__hinweis { margin-top: 24px; padding: 0 var(--block-pad); color: var(--grau-dunkel); }
+
+/* Bestätigung nach dem Absenden, an der Stelle des Formulars
+   (30. Dezember 2026) */
+.formular.ist-gesendet > :not(.bestaetigung),
+.newsletter.ist-gesendet > :not(.newsletter__text):not(.bestaetigung) { display: none; }
+.bestaetigung { color: var(--weiss); outline: none; overflow-wrap: anywhere; }
+.bestaetigung[hidden] { display: none; }
+.bestaetigung__titel { margin: 20px 0 12px; }
+.bestaetigung__zeichen {
+  display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #c9963a;
+}
+.bestaetigung__zeichen::before {
+  content: ""; width: 12px; height: 22px; margin-top: -6px;
+  border: solid #fff; border-width: 0 3px 3px 0; transform: rotate(45deg);
+}

@@ -964,6 +964,11 @@ def buchung(label, titel, unterzeile, einleitung, absaetze, wege_titel, wege, ma
               <p class="t-klein formular__hinweis">Deine Anfrage ist unverbindlich. Ich verwende deine Angaben, um dir zu antworten. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
               <p class="t-klein formular__meldung" data-buchung-meldung role="status"></p>
               <p class="t-klein formular__fussnote">Lieber erst schreiben? <a class="formular__mail" href="mailto:{mail}">Schicke mir eine E-Mail</a></p>
+              <div class="bestaetigung" data-bestaetigung tabindex="-1" hidden>
+                <span class="bestaetigung__zeichen" aria-hidden="true"></span>
+                <p class="t-h4 bestaetigung__titel">Danke für deine Anfrage</p>
+                <p>Sie ist angekommen. Ich melde mich persönlich bei dir<span data-bestaetigung-an></span>.</p>
+              </div>
             </form>
           </div>
         </div>

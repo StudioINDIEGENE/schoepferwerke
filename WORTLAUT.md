@@ -463,6 +463,18 @@ freiberuflerin“.
 
 Offen: fachliche Prüfung der AGB.
 
+## 30. Dezember 2026, Bestätigung nach dem Absenden
+
+Quelle: Benjamin, „Bitte bestätigung machen für Formular Newsletter und
+Session Formulare“. Der Wortlaut stammt nicht von Agnes.
+
+- Session: „Danke für deine Anfrage. Sie ist angekommen. Ich melde mich
+  persönlich bei dir unter [Adresse].“
+- Newsletter: „Danke, du bist eingetragen. Meine Impulse gehen an
+  [Adresse].“
+- Die Texte der Bestätigungen per E-Mail stehen in
+  `netlify/functions/bestaetigung.mjs`.
+
 ## Noch nicht angetastet
 
 Zurzeit nichts offen.

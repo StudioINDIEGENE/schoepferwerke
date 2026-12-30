@@ -201,6 +201,17 @@
      Seite selbst. Die Einträge liegen im Netlify-Konto, eine
      Benachrichtigung an ein Postfach richtet Benjamin dort ein. */
 
+  /* Nach dem Absenden tritt die Bestätigung an die Stelle des Formulars.
+     Sie nennt die eingetragene Adresse, damit ein Tippfehler auffällt. */
+  function bestaetigen(huelle, vorsatz, adresse) {
+    var kasten = huelle.querySelector("[data-bestaetigung]");
+    kasten.querySelector("[data-bestaetigung-an]").textContent = vorsatz + adresse;
+    kasten.hidden = false;
+    huelle.classList.add("ist-gesendet");
+    kasten.focus({ preventScroll: true });
+    kasten.scrollIntoView({ block: "center" });
+  }
+
   var form = document.querySelector("[data-newsletter]");
   var meldung = document.querySelector("[data-newsletter-meldung]");
 
@@ -225,7 +236,8 @@
         body: new URLSearchParams(new FormData(form)).toString()
       }).then(function (antwort) {
         if (!antwort.ok) throw new Error("Antwort " + antwort.status);
-        sagen("Danke, du bist eingetragen.");
+        sagen("");
+        bestaetigen(form.closest(".newsletter"), " ", feld.value.trim());
         form.reset();
       }).catch(function () {
         sagen("Das hat nicht geklappt. Bitte später erneut versuchen.");
@@ -265,9 +277,9 @@
         body: daten
       }).then(function (antwort) {
         if (!antwort.ok) throw new Error("Antwort " + antwort.status);
+        bMeldung.textContent = "";
+        bestaetigen(bForm, " unter ", mail.value.trim());
         bForm.reset();
-        bMeldung.textContent =
-          "Danke, deine Anfrage ist angekommen. Agnes meldet sich bei dir.";
       }).catch(function () {
         bMeldung.textContent =
           "Das hat gerade nicht geklappt. Schreib mir bitte direkt an " +

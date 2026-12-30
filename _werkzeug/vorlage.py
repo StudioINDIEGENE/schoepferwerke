@@ -389,6 +389,11 @@ def fuss(aktiv):
           </form>
           <p class="t-klein newsletter__hinweis">Du kannst dich jederzeit wieder abmelden. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
           <p class="t-klein newsletter__dank" data-newsletter-meldung role="status"></p>
+          <div class="bestaetigung" data-bestaetigung tabindex="-1" hidden>
+            <span class="bestaetigung__zeichen" aria-hidden="true"></span>
+            <p class="t-h4 bestaetigung__titel">Danke, du bist eingetragen</p>
+            <p>Meine Impulse gehen an<span data-bestaetigung-an></span>.</p>
+          </div>
         </div>
       </div>
       <div class="s2"></div>

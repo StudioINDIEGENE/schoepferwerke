@@ -25,8 +25,8 @@
 <link rel="apple-touch-icon" href="assets/img/Bilder/Framer/symbol-apple-touch.png">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/crimson-text-400-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-400-latin.woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=5275fd58">
-<link rel="stylesheet" href="assets/site-v2.css?v=5275fd58">
+<link rel="stylesheet" href="assets/site.css?v=5f2b96d7">
+<link rel="stylesheet" href="assets/site-v2.css?v=5f2b96d7">
 <script>document.documentElement.dataset.js = "ja";</script>
 </head>
 <body>
@@ -487,6 +487,11 @@
               <p class="t-klein formular__hinweis">Deine Anfrage ist unverbindlich. Ich verwende deine Angaben, um dir zu antworten. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
               <p class="t-klein formular__meldung" data-buchung-meldung role="status"></p>
               <p class="t-klein formular__fussnote">Lieber erst schreiben? <a class="formular__mail" href="mailto:schoepferwerke@gmail.com">Schicke mir eine E-Mail</a></p>
+              <div class="bestaetigung" data-bestaetigung tabindex="-1" hidden>
+                <span class="bestaetigung__zeichen" aria-hidden="true"></span>
+                <p class="t-h4 bestaetigung__titel">Danke für deine Anfrage</p>
+                <p>Sie ist angekommen. Ich melde mich persönlich bei dir<span data-bestaetigung-an></span>.</p>
+              </div>
             </form>
           </div>
         </div>
@@ -519,6 +524,11 @@
           </form>
           <p class="t-klein newsletter__hinweis">Du kannst dich jederzeit wieder abmelden. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
           <p class="t-klein newsletter__dank" data-newsletter-meldung role="status"></p>
+          <div class="bestaetigung" data-bestaetigung tabindex="-1" hidden>
+            <span class="bestaetigung__zeichen" aria-hidden="true"></span>
+            <p class="t-h4 bestaetigung__titel">Danke, du bist eingetragen</p>
+            <p>Meine Impulse gehen an<span data-bestaetigung-an></span>.</p>
+          </div>
         </div>
       </div>
       <div class="s2"></div>
@@ -564,7 +574,7 @@
   </footer>
 </main>
 
-<script src="assets/site.js?v=5275fd58"></script>
-<script src="assets/site-v2.js?v=5275fd58"></script>
+<script src="assets/site.js?v=5f2b96d7"></script>
+<script src="assets/site-v2.js?v=5f2b96d7"></script>
 </body>
 </html>
